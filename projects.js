@@ -100,4 +100,80 @@ window.PORTFOLIO_PROJECTS = [
       "주문 완료",
     ],
   },
+  {
+    id: "cine-mood",
+    title: "CINÉ MOOD",
+    englishTitle: "CINÉ MOOD",
+    category: "UI/UX",
+    type: "PERSONAL PROJECT",
+    subject: "영화 탐색 및 예매 서비스",
+    tools: ["Figma"],
+    scope: "UI/UX 디자인",
+    image: "assets/cine-mood.png",
+    detailPage: "cine-mood.html",
+    concept:
+      "영화 취향을 탐색하고 상영 정보를 확인해 예매까지 이어지는 영화 서비스 UI/UX 디자인입니다.",
+    designDirection:
+      "블랙과 차콜을 바탕으로 레드 포인트를 사용해 영화의 몰입감과 예매 흐름을 강조합니다.",
+    palette: [
+      { name: "BLACK", hex: "#101010" },
+      { name: "CHARCOAL", hex: "#282828" },
+      { name: "CINÉ RED", hex: "#D93B45" },
+    ],
+    typography: [
+      {
+        name: "영문 타이틀",
+        style: "세리프 스타일로 영화적인 인상과 브랜드 무드를 표현",
+      },
+      {
+        name: "한글 UI",
+        style: "가독성 높은 고딕 스타일로 영화 정보와 예매 단계를 전달",
+      },
+    ],
+    bookingFlow: [
+      "영화 탐색",
+      "영화 선택",
+      "극장 및 상영 일정 선택",
+      "좌석 선택",
+      "결제",
+      "예매 완료",
+    ],
+    designScreens: [
+      {
+        title: "메인",
+        purpose: "현재 상영작과 주요 콘텐츠를 한눈에 탐색합니다.",
+        image: "assets/cine-home.png",
+      },
+      {
+        title: "영화 탐색",
+        purpose: "영화 목록을 살펴보고 관람할 작품을 찾아갑니다.",
+        image: "assets/cine-movie.png",
+      },
+      {
+        title: "극장 및 상영 일정",
+        purpose: "선택한 영화의 관람 극장과 상영 일정을 확인합니다.",
+        image: "assets/cine-booking.png",
+      },
+      {
+        title: "좌석 선택",
+        purpose: "상영 회차에 맞춰 좌석을 선택합니다.",
+        image: "assets/cine-seat.png",
+      },
+      {
+        title: "결제",
+        purpose: "예매 정보를 확인하고 결제를 진행합니다.",
+        image: "assets/cine-payment.png",
+      },
+      {
+        title: "예매 완료",
+        purpose: "예매 완료 내용과 확인 정보를 살펴봅니다.",
+        image: "assets/cine-complete.png",
+      },
+      {
+        title: "이벤트",
+        purpose: "진행 중인 영화 이벤트와 혜택을 살펴봅니다.",
+        image: "assets/cine-event.png",
+      },
+    ],
+  },
 ];

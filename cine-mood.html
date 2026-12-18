@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101010" />
+    <meta
+      name="description"
+      content="CINÉ MOOD 영화 탐색 및 예매 서비스 UI/UX 디자인 프로젝트."
+    />
+    <title>CINÉ MOOD — SUGYEONG.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="cine-mood.css" />
+    <script src="projects.js" defer></script>
+    <script src="cine-mood-detail.js" defer></script>
+  </head>
+  <body class="cine-mood-page">
+    <a class="skip-link" href="#cine-mood-main">본문으로 바로가기</a>
+
+    <header class="cine-mood-header">
+      <a class="cine-mood-wordmark" href="index.html">SUGYEONG<span>.</span></a>
+      <a class="cine-mood-back-link" href="index.html#work">
+        <span aria-hidden="true">←</span> BACK TO WORK
+      </a>
+    </header>
+
+    <main id="cine-mood-main">
+      <section class="cine-mood-hero" aria-labelledby="cine-mood-title">
+        <div class="cine-mood-hero-copy">
+          <p class="cine-mood-overline">PERSONAL UI/UX PROJECT</p>
+          <h1 id="cine-mood-title"></h1>
+          <p class="cine-mood-subject" id="cine-mood-subject"></p>
+          <div class="cine-mood-project-meta">
+            <span id="cine-mood-category"></span>
+            <span id="cine-mood-type"></span>
+            <span id="cine-mood-scope"></span>
+            <span id="cine-mood-tools"></span>
+          </div>
+        </div>
+        <figure class="cine-mood-cover-frame">
+          <img id="cine-mood-cover" alt="" />
+        </figure>
+      </section>
+
+      <section class="cine-mood-section cine-mood-intro" aria-labelledby="cine-mood-intro-title">
+        <div class="cine-mood-section-heading">
+          <p class="cine-mood-section-index">01&nbsp; — &nbsp;PROJECT</p>
+          <h2 id="cine-mood-intro-title">프로젝트 소개</h2>
+        </div>
+        <p class="cine-mood-copy" id="cine-mood-concept"></p>
+        <div class="cine-mood-direction">
+          <h3>DESIGN CONCEPT</h3>
+          <p class="cine-mood-copy cine-mood-copy-secondary" id="cine-mood-direction-copy"></p>
+        </div>
+      </section>
+
+      <section class="cine-mood-section cine-mood-visual-system" aria-labelledby="cine-mood-visual-title">
+        <div class="cine-mood-section-heading">
+          <p class="cine-mood-section-index">02&nbsp; — &nbsp;VISUAL SYSTEM</p>
+          <h2 id="cine-mood-visual-title">컬러 및 타이포그래피</h2>
+        </div>
+        <div class="cine-mood-visual-grid">
+          <div>
+            <h3 class="cine-mood-panel-title">COLOR PALETTE</h3>
+            <div class="cine-mood-palette" id="cine-mood-palette"></div>
+          </div>
+          <div>
+            <h3 class="cine-mood-panel-title">TYPOGRAPHY</h3>
+            <div class="cine-mood-typography" id="cine-mood-typography"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cine-mood-section cine-mood-flow-section" aria-labelledby="cine-mood-flow-title">
+        <div class="cine-mood-section-heading">
+          <p class="cine-mood-section-index">03&nbsp; — &nbsp;BOOKING FLOW</p>
+          <h2 id="cine-mood-flow-title">영화 선택부터 예매 완료까지</h2>
+        </div>
+        <ol class="cine-mood-flow" id="cine-mood-flow"></ol>
+      </section>
+
+      <section class="cine-mood-section cine-mood-results-section" aria-labelledby="cine-mood-results-title">
+        <div class="cine-mood-section-heading">
+          <p class="cine-mood-section-index">04&nbsp; — &nbsp;DESIGN OUTPUT</p>
+          <h2 id="cine-mood-results-title">디자인 결과물</h2>
+          <p class="cine-mood-results-note">영화 예매 흐름의 주요 화면과 이벤트 화면을 담았습니다.</p>
+        </div>
+        <ol class="cine-mood-results" id="cine-mood-results"></ol>
+      </section>
+    </main>
+
+    <dialog
+      class="cine-mood-image-dialog"
+      id="cine-mood-image-dialog"
+      aria-label="디자인 결과물 크게 보기"
+    >
+      <form method="dialog">
+        <button class="cine-mood-image-dialog-close" aria-label="확대 이미지 닫기">×</button>
+      </form>
+      <img id="cine-mood-dialog-image" alt="" />
+    </dialog>
+
+    <footer class="cine-mood-footer">
+      <a class="cine-mood-wordmark" href="index.html">SUGYEONG<span>.</span></a>
+      <a href="index.html#work">BACK TO SELECTED WORK&nbsp; ↑</a>
+    </footer>
+  </body>
+</html>

@@ -78,7 +78,7 @@ if ("IntersectionObserver" in window) {
 
   if (!reducedMotion) {
     const revealTargets = document.querySelectorAll(
-      ".work-heading, .work-toolbar, .skills-heading, .skill-card, .contact-content",
+      ".about-heading, .about-profile, .about-story, .about-subsection-heading, .about-strength-card, .about-experience-item, .work-heading, .work-toolbar, .skills-heading, .skill-card, .contact-content",
     );
     const revealObserver = new IntersectionObserver(
       (entries, observer) => {
