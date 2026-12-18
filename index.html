@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="한수경의 포트폴리오. 디자인에서 구현까지, 경험을 만듭니다."
+    />
+    <meta name="theme-color" content="#F6F1E8" />
+    <title>SUGYEONG. — 한수경 포트폴리오</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="projects.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#home">본문으로 바로가기</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="SUGYEONG 홈">
+        SUGYEONG<span>.</span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="메뉴 열기"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="주요 메뉴">
+        <a class="nav-link" href="#about">ABOUT</a>
+        <a class="nav-link" href="#work">WORK</a>
+        <a class="nav-link" href="#skills">SKILLS</a>
+        <a class="nav-link" href="#contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="title-wrap">
+            <h1 id="hero-title">DESIGN TO<br />EXPERIENCE<span class="title-period">.</span></h1>
+            <svg class="title-loop" viewBox="0 0 430 185" aria-hidden="true">
+              <path d="M24 89C122 20 326-12 345 45c14 42-96 77-220 112-98 28-110-4-48-45" />
+            </svg>
+            <span class="title-spark" aria-hidden="true">✦</span>
+          </div>
+          <span class="intro-rule" aria-hidden="true"></span>
+          <p class="hero-intro">디자인에서 구현까지, 경험을 만드는 한수경입니다.</p>
+          <p class="hero-role">WEB PUBLISHER&nbsp; · &nbsp;UI/UX DESIGNER</p>
+          <a class="work-button" href="#work">
+            <span>VIEW MY WORK</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/hero-visual-clean.png"
+            alt="노트북과 휴대폰 화면을 표현한 포트폴리오 비주얼"
+          />
+        </div>
+
+        <a class="selected-work" href="#work">
+          <span class="selected-line" aria-hidden="true"></span>
+          <span class="selected-label">SELECTED WORK</span>
+          <span class="selected-chevron" aria-hidden="true"></span>
+          <span class="selected-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <p class="work-kicker">A COLLECTION OF RECENT PROJECTS</p>
+          <h2 id="work-title">SELECTED WORK<span>.</span></h2>
+        </div>
+        <div class="work-toolbar">
+          <p class="work-count">SELECTED PROJECTS <span id="project-count">— 00</span></p>
+          <div class="work-filters" role="group" aria-label="프로젝트 유형 필터">
+            <button class="filter-button is-active" type="button" data-filter="ALL" aria-pressed="true">ALL</button>
+            <button class="filter-button" type="button" data-filter="WEB" aria-pressed="false">WEB</button>
+            <button class="filter-button" type="button" data-filter="VIDEO" aria-pressed="false">VIDEO</button>
+            <button class="filter-button" type="button" data-filter="UI/UX" aria-pressed="false">UI/UX</button>
+          </div>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <p class="empty-projects" id="empty-projects" hidden>이 유형의 프로젝트가 아직 없습니다.</p>
+      </section>
+
+      <section class="skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="skills-heading">
+          <h2 id="skills-title">SKILLS &amp; TOOLS</h2>
+          <p>디자인에서 구현까지, 다양한 도구를 활용합니다.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-heading">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14" />
+                </svg>
+              </span>
+              <h3>WEB PUBLISHING</h3>
+            </div>
+            <ul class="skill-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Web</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-heading">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="16" height="16" rx="3" />
+                  <path d="M8 9h8M8 13h5M8 17h3" />
+                </svg>
+              </span>
+              <h3>UI/UX DESIGN</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Figma</li>
+              <li>Wireframe</li>
+              <li>Prototyping</li>
+              <li>Design System</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-heading">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m10 9 5 3-5 3V9Zm8-8v3m-1.5-1.5h3" />
+                </svg>
+              </span>
+              <h3>VIDEO &amp; AI</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Premiere Pro</li>
+              <li>After Effects</li>
+              <li>AI 이미지 생성</li>
+              <li>AI 영상 제작</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-heading">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="7" cy="7" r="3" />
+                  <circle cx="17" cy="7" r="3" />
+                  <circle cx="12" cy="17" r="3" />
+                  <path d="m9.5 9 1.2 4.9m3.8-4.9-1.2 4.9M10 7h4" />
+                </svg>
+              </span>
+              <h3>COLLABORATION</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Git / GitHub</li>
+              <li>VS Code</li>
+              <li>Notion</li>
+              <li>AI 바이브 코딩</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-content">
+          <p class="contact-eyebrow">CONTACT</p>
+          <h2 id="contact-title">LET'S WORK<br />TOGETHER<span>.</span></h2>
+          <p class="contact-subtitle">새로운 경험을 함께 만들어가고 싶습니다.</p>
+          <p class="contact-intro">디자인과 구현을 연결하며 꾸준히 성장하는 웹퍼블리셔, 한수경입니다.</p>
+
+          <div class="contact-links">
+            <div class="contact-item">
+              <span class="contact-label">EMAIL</span>
+              <span class="contact-pending">이메일 주소 추후 입력 예정</span>
+            </div>
+            <a
+              class="contact-item contact-github"
+              href="https://github.com/qdmh4861-coder"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>
+                <span class="contact-label">GITHUB</span>
+                <span class="contact-address">github.com/qdmh4861-coder</span>
+              </span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 HAN SU GYEONG. All Rights Reserved.</p>
+      <a class="top-button" href="#home" aria-label="페이지 최상단으로 이동">
+        <span>TOP</span>
+        <span aria-hidden="true">↑</span>
+      </a>
+    </footer>
+  </body>
+</html>

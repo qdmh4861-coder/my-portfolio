@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F8F5EF" />
+    <meta
+      name="description"
+      content="BLOOMÉ 꽃다발 판매 및 구독 서비스 UI/UX 디자인 프로젝트."
+    />
+    <title>BLOOMÉ — SUGYEONG.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="bloome.css" />
+    <script src="projects.js" defer></script>
+    <script src="bloome-detail.js" defer></script>
+  </head>
+  <body class="bloome-page">
+    <a class="skip-link" href="#bloome-main">본문으로 바로가기</a>
+
+    <header class="bloome-header">
+      <a class="bloome-wordmark" href="index.html">SUGYEONG<span>.</span></a>
+      <a class="bloome-back-link" href="index.html#work">
+        <span aria-hidden="true">←</span> BACK TO WORK
+      </a>
+    </header>
+
+    <main id="bloome-main">
+      <section class="bloome-hero" aria-labelledby="bloome-title">
+        <div class="bloome-hero-copy">
+          <p class="bloome-overline">PERSONAL UI/UX PROJECT</p>
+          <p class="bloome-korean-name" id="bloome-korean-name"></p>
+          <h1 id="bloome-title"></h1>
+          <p class="bloome-subtitle" id="bloome-subject"></p>
+          <div class="bloome-project-meta">
+            <span id="bloome-category"></span>
+            <span id="bloome-type"></span>
+            <span id="bloome-scope"></span>
+            <span id="bloome-tools"></span>
+          </div>
+        </div>
+        <figure class="bloome-cover-frame">
+          <img id="bloome-cover" alt="" />
+        </figure>
+      </section>
+
+      <section class="bloome-section bloome-intro" aria-labelledby="bloome-intro-title">
+        <div class="bloome-section-heading">
+          <p class="bloome-section-index">01&nbsp; — &nbsp;PROJECT</p>
+          <h2 id="bloome-intro-title">프로젝트 소개</h2>
+        </div>
+        <p class="bloome-copy" id="bloome-concept"></p>
+        <p class="bloome-copy bloome-copy-secondary" id="bloome-design-direction"></p>
+      </section>
+
+      <section class="bloome-section bloome-visual-system" aria-labelledby="bloome-visual-title">
+        <div class="bloome-section-heading">
+          <p class="bloome-section-index">02&nbsp; — &nbsp;VISUAL SYSTEM</p>
+          <h2 id="bloome-visual-title">컬러 및 타이포그래피</h2>
+        </div>
+        <div class="bloome-visual-grid">
+          <div class="bloome-palette-panel">
+            <h3>COLOR PALETTE</h3>
+            <div class="bloome-palette" id="bloome-palette"></div>
+          </div>
+          <div class="bloome-type-panel">
+            <h3>TYPOGRAPHY</h3>
+            <div class="bloome-typography" id="bloome-typography"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloome-section bloome-flow-section" aria-labelledby="bloome-flow-title">
+        <div class="bloome-section-heading">
+          <p class="bloome-section-index">03&nbsp; — &nbsp;USER JOURNEY</p>
+          <h2 id="bloome-flow-title">사용자 구매 흐름</h2>
+        </div>
+        <ol class="bloome-flow" id="bloome-flow"></ol>
+      </section>
+
+      <section class="bloome-section bloome-results-section" aria-labelledby="bloome-results-title">
+        <div class="bloome-section-heading">
+          <p class="bloome-section-index">04&nbsp; — &nbsp;DESIGN OUTPUT</p>
+          <h2 id="bloome-results-title">디자인 결과물</h2>
+          <p class="bloome-results-note">꽃을 탐색하고 주문을 완료하는 흐름을 화면별로 담았습니다.</p>
+        </div>
+        <ol class="bloome-results" id="bloome-results"></ol>
+      </section>
+    </main>
+
+    <dialog
+      class="bloome-image-dialog"
+      id="bloome-image-dialog"
+      aria-label="디자인 결과물 크게 보기"
+    >
+      <form method="dialog">
+        <button class="bloome-image-dialog-close" aria-label="확대 이미지 닫기">×</button>
+      </form>
+      <img id="bloome-dialog-image" alt="" />
+    </dialog>
+
+    <footer class="bloome-footer">
+      <a class="bloome-wordmark" href="index.html">SUGYEONG<span>.</span></a>
+      <a href="index.html#work">BACK TO SELECTED WORK&nbsp; ↑</a>
+    </footer>
+  </body>
+</html>
