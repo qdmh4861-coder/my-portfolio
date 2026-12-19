@@ -1,0 +1,1438 @@
+.ongyeol-page {
+  --ongyeol-ivory: #f2f0e8;
+  --ongyeol-cream: #e7e1d3;
+  --ongyeol-olive: #65704f;
+  --ongyeol-charcoal: #292a25;
+  --ongyeol-muted: #77786e;
+  --ongyeol-rule: rgb(41 42 37 / 17%);
+  min-width: 320px;
+  background: var(--ongyeol-ivory);
+  color: var(--ongyeol-charcoal);
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.ongyeol-page .skip-link {
+  background: var(--ongyeol-olive);
+  color: #fff;
+}
+
+.ongyeol-header,
+.ongyeol-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px clamp(22px, 6vw, 96px);
+}
+
+.ongyeol-header {
+  min-height: 76px;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-wordmark {
+  color: var(--ongyeol-charcoal);
+  font-family: var(--serif, "Bodoni Moda", serif);
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.ongyeol-wordmark span {
+  color: var(--ongyeol-olive);
+}
+
+.ongyeol-back-link,
+.ongyeol-footer > a:last-child {
+  color: var(--ongyeol-charcoal);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ongyeol-back-link span {
+  margin-right: 7px;
+  color: var(--ongyeol-olive);
+  font-size: 16px;
+}
+
+.ongyeol-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+  width: min(100% - 48px, 1320px);
+  min-height: 690px;
+  margin: 0 auto;
+  padding: 76px 0 96px;
+}
+
+.ongyeol-hero-copy {
+  position: relative;
+  z-index: 1;
+  padding-left: clamp(0px, 4vw, 58px);
+}
+
+.ongyeol-eyebrow,
+.ongyeol-section-index,
+.ongyeol-system-label,
+.ongyeol-screen-index {
+  margin: 0;
+  color: var(--ongyeol-olive);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.ongyeol-korean-name {
+  margin: 48px 0 0;
+  color: var(--ongyeol-muted);
+  font-size: 14px;
+  letter-spacing: 0.2em;
+}
+
+.ongyeol-hero h1 {
+  margin: 2px 0 18px;
+  font-family: var(--serif, "Bodoni Moda", serif);
+  font-size: clamp(54px, 7.7vw, 108px);
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+.ongyeol-hero-description {
+  max-width: 380px;
+  margin: 0;
+  font-size: clamp(17px, 2vw, 23px);
+  font-weight: 500;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+.ongyeol-hero-type {
+  margin: 24px 0 0;
+  color: var(--ongyeol-muted);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  line-height: 1.9;
+}
+
+.ongyeol-hero-actions,
+.ongyeol-link-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.ongyeol-hero-actions {
+  margin-top: 37px;
+}
+
+.ongyeol-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.ongyeol-button span {
+  font-size: 16px;
+}
+
+.ongyeol-button-dark {
+  background: var(--ongyeol-charcoal);
+  color: var(--ongyeol-ivory);
+}
+
+.ongyeol-button-dark:hover {
+  background: var(--ongyeol-olive);
+}
+
+.ongyeol-text-link {
+  color: var(--ongyeol-charcoal);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ongyeol-text-link span {
+  margin-left: 8px;
+  color: var(--ongyeol-olive);
+}
+
+.ongyeol-hero-image {
+  position: relative;
+  margin: 0;
+}
+
+.ongyeol-hero-image img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  border: 1px solid #858775;
+}
+
+.ongyeol-hero-image figcaption {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  padding: 5px 8px;
+  background: rgb(242 240 232 / 88%);
+  color: var(--ongyeol-muted);
+  font-size: 8px;
+  letter-spacing: 0.14em;
+}
+
+.ongyeol-section {
+  padding: clamp(76px, 10vw, 142px) max(24px, calc((100% - 1180px) / 2));
+}
+
+.ongyeol-section-heading {
+  max-width: 1180px;
+  margin: 0 auto 54px;
+}
+
+.ongyeol-section-heading h2,
+.ongyeol-links h2 {
+  margin: 13px 0 0;
+  font-size: clamp(28px, 4.2vw, 48px);
+  font-weight: 500;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.ongyeol-overview {
+  background: #e9e5d9;
+}
+
+.ongyeol-overview-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(36px, 9vw, 130px);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.ongyeol-overview-copy p,
+.ongyeol-section-intro,
+.ongyeol-review-copy p {
+  color: #585a51;
+  font-size: 14px;
+  line-height: 2;
+  word-break: keep-all;
+}
+
+.ongyeol-overview-copy .ongyeol-lead {
+  margin: 0 0 22px;
+  color: var(--ongyeol-charcoal);
+  font-size: clamp(19px, 2.3vw, 26px);
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.ongyeol-facts {
+  margin: 0;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-facts div {
+  display: grid;
+  grid-template-columns: minmax(95px, 0.55fr) 1fr;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-facts dt {
+  color: var(--ongyeol-olive);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.ongyeol-facts dd {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.ongyeol-section-intro {
+  max-width: 700px;
+  margin: -28px 0 46px;
+}
+
+.ongyeol-goal-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1180px;
+  margin: 0 auto;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-goal-list article {
+  min-height: 222px;
+  padding: 25px 20px 20px 0;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-goal-list article + article {
+  padding-left: 21px;
+  border-left: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-goal-list article > span,
+.ongyeol-contribution-list li > span,
+.ongyeol-collaboration-grid article > span {
+  color: var(--ongyeol-olive);
+  font-family: var(--serif, "Bodoni Moda", serif);
+  font-size: 15px;
+}
+
+.ongyeol-goal-list h3,
+.ongyeol-collaboration-grid h3 {
+  margin: 29px 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.ongyeol-goal-list p,
+.ongyeol-collaboration-grid p {
+  margin: 0;
+  color: var(--ongyeol-muted);
+  font-size: 12px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.ongyeol-strategy {
+  background: var(--ongyeol-charcoal);
+  color: var(--ongyeol-ivory);
+}
+
+.ongyeol-strategy .ongyeol-section-index {
+  color: #c1c6a9;
+}
+
+.ongyeol-strategy-layout {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  gap: 72px;
+  max-width: 1180px;
+  margin: 0 auto 63px;
+}
+
+.ongyeol-strategy-lead {
+  max-width: 540px;
+  margin: 0;
+  color: #f4f1e8;
+  font-size: clamp(19px, 2.4vw, 28px);
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+.ongyeol-strategy-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ongyeol-strategy-points li {
+  padding: 16px 0;
+  border-bottom: 1px solid rgb(242 240 232 / 20%);
+  color: #e4e0d4;
+  font-size: 12px;
+}
+
+.ongyeol-journey {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 27px 24px;
+  border: 1px solid rgb(242 240 232 / 28%);
+}
+
+.ongyeol-journey > div {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ongyeol-journey > div span {
+  color: #c1c6a9;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+}
+
+.ongyeol-journey strong {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ongyeol-journey small {
+  color: #b7b7ac;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.ongyeol-journey-arrow {
+  color: #c1c6a9;
+  font-size: 17px;
+}
+
+.ongyeol-caption {
+  margin: 14px 0 0;
+  color: var(--ongyeol-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.ongyeol-strategy > .ongyeol-caption {
+  max-width: 1180px;
+  margin-right: auto;
+  margin-left: auto;
+  color: #b7b7ac;
+  text-align: right;
+}
+
+.ongyeol-system-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.ongyeol-system-block {
+  padding: 30px;
+  border: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-system-block h3 {
+  margin: 11px 0 27px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.ongyeol-swatches {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 21px 17px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ongyeol-swatches li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ongyeol-swatches small {
+  display: block;
+  margin-top: 4px;
+  color: var(--ongyeol-muted);
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.ongyeol-swatch {
+  width: 42px;
+  aspect-ratio: 1;
+  flex: 0 0 auto;
+  border: 1px solid rgb(41 42 37 / 16%);
+}
+
+.swatch-white { background: #fff; }
+.swatch-black { background: #101010; }
+.swatch-lavender { background: #e5def3; }
+.swatch-green { background: #718062; }
+
+.ongyeol-type-observation {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  gap: 17px;
+  padding: 17px 0;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-type-observation > span {
+  color: var(--ongyeol-charcoal);
+}
+
+.ongyeol-type-serif {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 0.18em;
+}
+
+.ongyeol-type-sans {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.ongyeol-type-observation p {
+  margin: 0;
+  color: var(--ongyeol-muted);
+  font-size: 11px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+.ongyeol-component-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 17px;
+}
+
+.ongyeol-component-list span {
+  padding: 8px 10px;
+  border: 1px solid var(--ongyeol-rule);
+  color: #55574e;
+  font-size: 10px;
+}
+
+.ongyeol-contribution {
+  background: #e9e5d9;
+}
+
+.ongyeol-contribution-intro {
+  display: grid;
+  grid-template-columns: 0.45fr 1fr;
+  gap: 30px;
+  max-width: 1180px;
+  margin: 0 auto 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-contribution-intro span {
+  color: var(--ongyeol-olive);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.ongyeol-contribution-intro p {
+  max-width: 520px;
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.ongyeol-contribution-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.ongyeol-contribution-list li {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 79px;
+  padding: 14px 18px 14px 0;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-contribution-list li:nth-child(odd) {
+  margin-right: 25px;
+}
+
+.ongyeol-contribution-list li:nth-child(even) {
+  padding-left: 18px;
+  border-left: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-contribution-list li p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+.ongyeol-contribution-list li b {
+  color: var(--ongyeol-muted);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-align: right;
+}
+
+.ongyeol-screens .ongyeol-section-heading {
+  margin-bottom: 53px;
+}
+
+.ongyeol-screens .ongyeol-section-intro {
+  margin: 18px 0 0;
+}
+
+.ongyeol-screen-list {
+  display: grid;
+  gap: 45px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.ongyeol-screen-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(30px, 6vw, 82px);
+}
+
+.ongyeol-screen-card-reverse .ongyeol-screen-visual {
+  order: 2;
+}
+
+.ongyeol-screen-visual {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--ongyeol-rule);
+  background: #fff;
+  line-height: 0;
+  cursor: zoom-in;
+}
+
+.ongyeol-screen-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.ongyeol-screen-zoom {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid rgb(41 42 37 / 24%);
+  border-radius: 50%;
+  background: var(--ongyeol-ivory);
+  color: var(--ongyeol-olive);
+  font-size: 18px;
+  line-height: 1;
+  opacity: 0.82;
+  transition: opacity 180ms ease;
+}
+
+.ongyeol-screen-visual:hover .ongyeol-screen-zoom,
+.ongyeol-screen-visual:focus-visible .ongyeol-screen-zoom {
+  opacity: 1;
+}
+
+.ongyeol-screen-visual:focus-visible {
+  outline: 2px solid var(--ongyeol-olive);
+  outline-offset: 4px;
+}
+
+.ongyeol-image-dialog {
+  position: fixed;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: 96vw;
+  max-height: 96svh;
+  margin: auto;
+  padding: 52px 16px 16px;
+  overflow: auto;
+  border: 1px solid rgb(101 112 79 / 35%);
+  background: var(--ongyeol-ivory);
+  box-shadow: 0 24px 80px rgb(20 24 18 / 35%);
+}
+
+.ongyeol-image-dialog::backdrop {
+  background: rgb(24 27 22 / 78%);
+}
+
+.ongyeol-image-dialog form {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+}
+
+.ongyeol-image-dialog-close {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid var(--ongyeol-rule);
+  border-radius: 50%;
+  background: var(--ongyeol-ivory);
+  color: var(--ongyeol-charcoal);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ongyeol-image-dialog > img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0 auto;
+}
+
+.ongyeol-screen-copy {
+  padding: 12px 0;
+}
+
+.ongyeol-screen-copy h3 {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 13px 0 25px;
+  font-family: var(--serif, "Bodoni Moda", serif);
+  font-size: 31px;
+  font-weight: 400;
+}
+
+.ongyeol-screen-copy h3 span {
+  color: var(--ongyeol-muted);
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ongyeol-screen-copy dl,
+.ongyeol-problem-list dl {
+  margin: 0;
+}
+
+.ongyeol-screen-copy dl div,
+.ongyeol-problem-list dl div {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 13px;
+  padding: 13px 0;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-screen-copy dt,
+.ongyeol-problem-list dt {
+  color: var(--ongyeol-olive);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ongyeol-screen-copy dd,
+.ongyeol-problem-list dd {
+  margin: 0;
+  color: #62635a;
+  font-size: 11px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+.ongyeol-responsive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(16px, 2.5vw, 32px);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.ongyeol-responsive-card {
+  min-width: 0;
+  padding-top: 15px;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-responsive-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: var(--ongyeol-olive);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.ongyeol-responsive-meta strong {
+  color: var(--ongyeol-muted);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.ongyeol-responsive-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--ongyeol-rule);
+  background: #fff;
+  line-height: 0;
+  cursor: zoom-in;
+}
+
+.ongyeol-responsive-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.ongyeol-responsive-image:focus-visible {
+  outline: 2px solid var(--ongyeol-olive);
+  outline-offset: 4px;
+}
+
+.ongyeol-responsive-description {
+  margin: 14px 0 0;
+  color: var(--ongyeol-muted);
+  font-size: 11px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+.ongyeol-problems {
+  background: #e9e5d9;
+}
+
+.ongyeol-problem-list {
+  max-width: 1180px;
+  margin: 0 auto;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-problem-list article {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 22px;
+  padding: 32px 0 38px;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-problem-list .ongyeol-problem-item-has-image {
+  grid-template-columns: 48px minmax(0, 1fr) minmax(250px, 0.62fr);
+  align-items: start;
+}
+
+.ongyeol-problem-number {
+  color: var(--ongyeol-olive);
+  font-family: var(--serif, "Bodoni Moda", serif);
+  font-size: 22px;
+}
+
+.ongyeol-problem-list h3 {
+  margin: 0 0 17px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.ongyeol-problem-content {
+  min-width: 0;
+}
+
+.ongyeol-problem-stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0;
+}
+
+.ongyeol-problem-stages div {
+  display: block;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-problem-stages dt {
+  color: var(--ongyeol-olive);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ongyeol-problem-stages dd {
+  margin: 8px 0 0;
+  color: #62635a;
+  font-size: 11px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+.ongyeol-problem-evidence {
+  min-width: 0;
+}
+
+.ongyeol-problem-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--ongyeol-rule);
+  background: #fff;
+  line-height: 0;
+  cursor: zoom-in;
+}
+
+.ongyeol-problem-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.ongyeol-problem-image:focus-visible {
+  outline: 2px solid var(--ongyeol-olive);
+  outline-offset: 4px;
+}
+
+.ongyeol-problem-evidence-note {
+  margin: 8px 0 0;
+  color: var(--ongyeol-muted);
+  font-size: 9px;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.ongyeol-collaboration-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1180px;
+  margin: 0 auto;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-collaboration-grid article {
+  min-height: 206px;
+  padding: 22px 18px 18px 0;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-collaboration-grid article + article {
+  padding-left: 18px;
+  border-left: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-collaboration-grid h3 {
+  margin-top: 40px;
+}
+
+.ongyeol-review {
+  background: #dfe2d4;
+}
+
+.ongyeol-review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(20px, 3vw, 40px);
+  max-width: 1180px;
+  margin: 0 auto;
+  border-top: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-review-item {
+  min-width: 0;
+  padding: 21px 0 25px;
+  border-bottom: 1px solid var(--ongyeol-rule);
+}
+
+.ongyeol-review-index {
+  margin: 0 0 13px;
+  color: var(--ongyeol-olive);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.ongyeol-review-item h3 {
+  margin: 0 0 10px;
+  color: var(--ongyeol-charcoal);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.ongyeol-review-item > p:last-child {
+  margin: 0;
+  color: #585a51;
+  font-size: 12px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.ongyeol-links {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 76px max(24px, calc((100% - 1180px) / 2));
+  background: var(--ongyeol-olive);
+  color: #fff;
+}
+
+.ongyeol-links .ongyeol-section-index {
+  color: #e4e7d8;
+}
+
+.ongyeol-links h2 {
+  max-width: 530px;
+  font-size: clamp(25px, 3.4vw, 39px);
+}
+
+.ongyeol-link-actions {
+  justify-content: end;
+}
+
+.ongyeol-button-light {
+  background: var(--ongyeol-ivory);
+  color: var(--ongyeol-charcoal);
+}
+
+.ongyeol-button-light:hover {
+  background: #fff;
+}
+
+.ongyeol-button-outline {
+  border-color: rgb(255 255 255 / 65%);
+  color: #fff;
+}
+
+.ongyeol-button-outline:hover {
+  border-color: #fff;
+  background: rgb(255 255 255 / 10%);
+}
+
+.ongyeol-footer {
+  min-height: 92px;
+  background: var(--ongyeol-charcoal);
+  color: var(--ongyeol-ivory);
+}
+
+.ongyeol-footer .ongyeol-wordmark,
+.ongyeol-footer > a:last-child {
+  color: var(--ongyeol-ivory);
+}
+
+.ongyeol-footer p {
+  margin: 0;
+  color: #b8b8ac;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+.ongyeol-footer > a:last-child {
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  .ongyeol-hero {
+    grid-template-columns: 0.9fr 1.1fr;
+    min-height: 590px;
+    gap: 30px;
+  }
+
+  .ongyeol-hero-copy {
+    padding-left: 0;
+  }
+
+  .ongyeol-overview-grid {
+    gap: 42px;
+  }
+
+  .ongyeol-goal-list,
+  .ongyeol-collaboration-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ongyeol-goal-list article:nth-child(3),
+  .ongyeol-collaboration-grid article:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .ongyeol-goal-list article:nth-child(4),
+  .ongyeol-collaboration-grid article:nth-child(4) {
+    padding-left: 21px;
+    border-left: 1px solid var(--ongyeol-rule);
+  }
+
+  .ongyeol-journey {
+    gap: 7px;
+    padding: 22px 15px;
+  }
+
+  .ongyeol-journey strong {
+    font-size: 11px;
+  }
+
+  .ongyeol-journey small {
+    font-size: 9px;
+  }
+
+  .ongyeol-system-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ongyeol-review-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ongyeol-links {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .ongyeol-link-actions {
+    justify-content: start;
+  }
+}
+
+@media (max-width: 640px) {
+  .ongyeol-header,
+  .ongyeol-footer {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .ongyeol-header {
+    min-height: 66px;
+  }
+
+  .ongyeol-back-link {
+    font-size: 10px;
+  }
+
+  .ongyeol-hero {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    width: calc(100% - 40px);
+    min-height: initial;
+    padding: 65px 0 73px;
+  }
+
+  .ongyeol-korean-name {
+    margin-top: 31px;
+  }
+
+  .ongyeol-hero h1 {
+    font-size: clamp(56px, 16vw, 82px);
+  }
+
+  .ongyeol-hero-type {
+    max-width: 300px;
+  }
+
+  .ongyeol-hero-actions {
+    align-items: start;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 26px;
+  }
+
+  .ongyeol-hero-image {
+    width: 100%;
+  }
+
+  .ongyeol-hero-image figcaption {
+    right: 8px;
+    bottom: 8px;
+    font-size: 7px;
+  }
+
+  .ongyeol-section {
+    padding: 72px 20px;
+  }
+
+  .ongyeol-section-heading {
+    margin-bottom: 37px;
+  }
+
+  .ongyeol-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .ongyeol-review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ongyeol-overview-grid,
+  .ongyeol-strategy-layout {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .ongyeol-facts div {
+    grid-template-columns: 95px 1fr;
+  }
+
+  .ongyeol-section-intro {
+    margin: -13px 0 32px;
+    font-size: 13px;
+  }
+
+  .ongyeol-goal-list,
+  .ongyeol-collaboration-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ongyeol-goal-list article {
+    min-height: 208px;
+    padding-right: 13px;
+  }
+
+  .ongyeol-goal-list article + article,
+  .ongyeol-collaboration-grid article + article {
+    padding-left: 13px;
+  }
+
+  .ongyeol-goal-list article:nth-child(3),
+  .ongyeol-collaboration-grid article:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .ongyeol-goal-list article:nth-child(4),
+  .ongyeol-collaboration-grid article:nth-child(4) {
+    padding-left: 13px;
+  }
+
+  .ongyeol-goal-list h3,
+  .ongyeol-collaboration-grid h3 {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .ongyeol-goal-list p,
+  .ongyeol-collaboration-grid p {
+    font-size: 11px;
+  }
+
+  .ongyeol-strategy-layout {
+    margin-bottom: 35px;
+  }
+
+  .ongyeol-strategy-points {
+    gap: 0 14px;
+  }
+
+  .ongyeol-strategy-points li {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .ongyeol-journey {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px 15px;
+  }
+
+  .ongyeol-journey > div {
+    grid-template-columns: 35px 1fr;
+    align-items: baseline;
+    gap: 4px 8px;
+  }
+
+  .ongyeol-journey strong {
+    font-size: 12px;
+  }
+
+  .ongyeol-journey small {
+    grid-column: 2;
+    font-size: 9px;
+  }
+
+  .ongyeol-journey-arrow {
+    justify-self: start;
+    margin-left: 9px;
+    font-size: 13px;
+    transform: rotate(90deg);
+  }
+
+  .ongyeol-system-block {
+    padding: 22px 17px;
+  }
+
+  .ongyeol-swatches {
+    gap: 18px 10px;
+  }
+
+  .ongyeol-swatch {
+    width: 34px;
+  }
+
+  .ongyeol-swatches li {
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .ongyeol-type-observation {
+    grid-template-columns: 105px 1fr;
+    gap: 12px;
+  }
+
+  .ongyeol-type-serif {
+    font-size: 17px;
+  }
+
+  .ongyeol-type-observation p {
+    font-size: 10px;
+  }
+
+  .ongyeol-contribution-intro {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .ongyeol-contribution-intro p {
+    font-size: 18px;
+  }
+
+  .ongyeol-contribution-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ongyeol-contribution-list li:nth-child(odd) {
+    margin-right: 0;
+  }
+
+  .ongyeol-contribution-list li:nth-child(even) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .ongyeol-contribution-list li {
+    grid-template-columns: 30px 1fr;
+    gap: 10px;
+  }
+
+  .ongyeol-contribution-list li b {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .ongyeol-screen-list {
+    gap: 52px;
+  }
+
+  .ongyeol-screen-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .ongyeol-screen-card-reverse .ongyeol-screen-visual {
+    order: 0;
+  }
+
+  .ongyeol-responsive-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .ongyeol-screen-visual {
+    width: 100%;
+  }
+
+  .ongyeol-screen-copy h3 {
+    margin-bottom: 20px;
+    font-size: 27px;
+  }
+
+  .ongyeol-screen-copy dl div {
+    grid-template-columns: 68px 1fr;
+    gap: 9px;
+  }
+
+  .ongyeol-problem-list article {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .ongyeol-problem-list .ongyeol-problem-item-has-image {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+
+  .ongyeol-problem-evidence {
+    grid-column: 2;
+  }
+
+  .ongyeol-problem-list h3 {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .ongyeol-problem-stages {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ongyeol-collaboration-grid article {
+    min-height: 190px;
+    padding-right: 13px;
+  }
+
+  .ongyeol-links {
+    padding: 65px 20px;
+  }
+
+  .ongyeol-link-actions {
+    align-items: stretch;
+    flex-direction: column;
+    width: 100%;
+    gap: 11px;
+  }
+
+  .ongyeol-button {
+    justify-content: space-between;
+  }
+
+  .ongyeol-footer {
+    align-items: start;
+    flex-wrap: wrap;
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  .ongyeol-footer p {
+    order: 3;
+    width: 100%;
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ongyeol-button,
+  .ongyeol-screen-zoom {
+    transition: none;
+  }
+}

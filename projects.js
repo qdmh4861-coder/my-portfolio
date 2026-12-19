@@ -5,7 +5,8 @@ window.PORTFOLIO_PROJECTS = [
     category: "WEB",
     type: "TEAM PROJECT",
     image: "assets/ongyeol.jpg",
-    url: "https://uiwhinabe.github.io/ONGYEOL/",
+    detailPage: "ongyeol.html",
+    websiteUrl: "https://uiwhinabe.github.io/ONGYEOL/",
   },
   {
     id: "humane",
