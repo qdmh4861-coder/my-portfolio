@@ -1,0 +1,172 @@
+﻿body.forest {
+  --hm-bg: #14251c;
+  --hm-text: #f8f5ef;
+  --hm-gold: #c5a46d;
+  --hm-muted: #c3c9be;
+  --hm-line: rgb(197 164 109 / 32%);
+  min-width: 0;
+  color-scheme: dark;
+  word-break: keep-all;
+}
+
+.forest main {
+  width: min(88%, 1400px);
+  margin: auto;
+
+}
+
+.intro, .chapter {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 35fr 59fr;
+  gap: 6%;
+}
+
+.forest main > section {
+  padding-block: clamp(48px, 7vw, 108px);
+  border-bottom: 1px solid var(--hm-line);
+}
+
+.intro { align-items: center; }
+.intro img { width: 100%; height: auto; }
+
+.forest .label {
+  display: block;
+  color: var(--hm-gold);
+  font-size: 11px;
+  letter-spacing: .16em;
+  margin-bottom: 18px;
+}
+
+.forest h1, .forest h2, .quote {
+  font-family: "Batang", "AppleMyungjo", serif;
+  font-weight: 400;
+  letter-spacing: -.045em;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.forest h1 { font-size: clamp(38px, 4.45vw, 72px); }
+.forest h2 { font-size: clamp(25px, 2.4vw, 38px); }
+.forest .english {
+  font: 500 clamp(16px, 1.5vw, 24px) var(--serif);
+  color: var(--hm-gold);
+  letter-spacing: .08em;
+  margin: 14px 0 28px;
+}
+
+.forest .jump {
+  display: inline-block;
+  margin-top: 32px;
+  border-bottom: 1px solid var(--hm-gold);
+  padding-bottom: 5px;
+  font-size: 14px;
+}
+.forest .jump:hover, .forest dt, .forest h3 { color: var(--hm-gold); }
+.chapter { line-height: 2; }
+.chapter > :last-child { max-width: 640px; }
+.forest h3 { font-size: 16px; margin-top: 28px; }
+.forest .quote { font-size: clamp(21px, 2vw, 30px); margin-bottom: 24px; }
+.forest dl, .forest dd { margin: 0; }
+.chapter p + p { margin-top: 1.2em; }
+.chapter h3:first-child { margin-top: 0; }
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 12px clamp(16px, 3vw, 48px);
+}
+.facts dt { font-size: .92em; }
+.forest .trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 28px);
+  font-size: 14px;
+  line-height: 1.65;
+  text-wrap: balance;
+}
+.trio dt { margin-bottom: 8px; }
+.forest .keywords {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hm-line);
+}
+.keywords dt { font: 500 clamp(14px, 2vw, 23px) var(--serif); }
+.forest .palette { margin-bottom: 32px; }
+.palette dt { font-weight: 600; }
+.palette small { display: block; color: var(--hm-muted); }
+.palette dt::before {
+  content: "";
+  display: block;
+  height: 52px;
+  background: var(--hm-bg);
+  border: 1px solid var(--hm-line);
+  margin-bottom: 14px;
+}
+.palette div:nth-child(2) dt::before { background: var(--hm-text); }
+.palette div:last-child dt::before { background: var(--hm-gold); }
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  color: var(--hm-muted);
+  font-size: 14px;
+}
+.steps li {
+  counter-increment: step;
+  padding: 20px 12% 0 0;
+  border-top: 1px solid var(--hm-line);
+  position: relative;
+}
+.steps li::before {
+  content: "STEP " counter(step, decimal-leading-zero);
+  color: var(--hm-gold);
+  font-size: 12px;
+  letter-spacing: .12em;
+}
+.steps li::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--hm-gold);
+}
+.forest .steps h3 { margin: 8px 0; color: var(--hm-text); }
+.skills { margin: 24px 0 0; padding-left: 1.2em; }
+.skills li::marker { color: var(--hm-gold); }
+.ending { text-align: center; }
+.ending .jump { border: 1px solid var(--hm-gold); padding: 12px 24px; }
+@media (max-width: 800px) {
+  .steps { grid-template-columns: 1fr; margin-top: 32px; }
+  .steps li { border: none; padding: 0 0 30px 24px; }
+  .steps li:not(:last-child) { border-left: 1px solid var(--hm-line); }
+  .steps li:last-child { padding-bottom: 0; }
+  .steps li::after { top: 9px; left: -4px; }
+}
+@media (max-width: 520px) {
+  .forest .trio { font-size: 12px; }
+  .keywords dt { font-size: 13px; }
+  .palette dt { font-size: 11px; }
+  .facts { grid-template-columns: 1fr; gap: 0; }
+  .facts dd + dt { margin-top: 14px; }
+}
+#film video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 32px;
+  background: black;
+}
+
+
+@media (max-width: 900px) {
+  .intro, .chapter { grid-template-columns: 1fr; gap: 32px; }
+  .forest h1 { font-size: clamp(40px, 8vw, 62px); }
+  .forest main { font-size: 15px; }
+}

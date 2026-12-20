@@ -18,6 +18,17 @@ window.PORTFOLIO_PROJECTS = [
     websiteUrl: "https://qdmh4861-coder.github.io/UNDEFINED/"
   },
   {
+    id: "seoul-forest",
+    title: "서울의 시간을 지켜온 숲",
+    englishTitle: "THE FOREST OF SEOUL",
+    category: "VIDEO",
+    type: "PERSONAL PROJECT",
+    genre: "국가산림문화자산 공모전 준비 작품",
+    image: "assets/seoul-forest.png",
+    detailPage: "seoul-forest.html",
+    videos: [{ title: "본편", src: "assets/videos/seoul-forest.mp4" }],
+  },
+  {
     id: "humane",
     title: "휴마네 (HUMANE)",
     englishTitle: "HUMANE",

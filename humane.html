@@ -1,108 +1,370 @@
+
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#11100F" />
-    <meta
-      name="description"
-      content="휴마네(HUMANE) AI 공익광고 캠페인 프로젝트 상세."
-    />
-    <title>HUMANE — SUGYEONG.</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="humane.css" />
-    <script src="projects.js" defer></script>
-    <script src="humane-detail.js" defer></script>
-  </head>
-  <body class="humane-page">
-    <a class="skip-link" href="#project-main">본문으로 바로가기</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151311">
+  <title>HUMANE — SUGYEONG.</title>
 
-    <header class="humane-header">
-      <a class="humane-wordmark" href="index.html">SUGYEONG<span>.</span></a>
-      <a class="humane-back-link" href="index.html#work">
-        <span aria-hidden="true">←</span> BACK TO WORK
-      </a>
-    </header>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <figure class="humane-cover-frame" id="humane-cover"></figure>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="humane.css">
 
-    <main id="project-main">
-      <section class="humane-hero" aria-labelledby="humane-title">
-        <div class="humane-hero-content">
-          <p class="humane-overline">AI PUBLIC SERVICE CAMPAIGN</p>
-          <p class="humane-korean-name" id="humane-korean-name"></p>
-          <h1 id="humane-title"></h1>
-          <div class="humane-hero-meta">
-            <span id="humane-category"></span>
-            <span class="humane-meta-divider" aria-hidden="true">/</span>
-            <span id="humane-type"></span>
-          </div>
-          <a class="humane-scroll-link" href="#project-intro">
-            EXPLORE PROJECT <span aria-hidden="true">↓</span>
-          </a>
+  <script src="projects.js" defer></script>
+  <script src="humane-detail.js" defer></script>
+</head>
+
+<body class="humane-page">
+
+  <header class="hm-header">
+    <a class="hm-wordmark" href="index.html">
+      SUGYEONG<span>.</span>
+    </a>
+    <a class="hm-back" href="index.html#work">
+      ← WORK로 돌아가기
+    </a>
+  </header>
+
+  <main id="humane-main">
+
+    <!-- MAIN VISUAL -->
+
+    <section class="hm-hero">
+      <div class="hm-hero-copy">
+        <p class="hm-index">TEAM PROJECT / AI PUBLIC SERVICE AD</p>
+
+        <h1 id="hm-title">HUMANE</h1>
+
+        <p class="hm-subtitle">완벽함을 판매하는 백화점</p>
+
+        <p class="hm-message">
+          모든 상품의 가격은 0원.<br>
+          당신이 지불해야 할 대가는 무엇입니까?
+        </p>
+
+        <div class="hm-meta">
+          <span>AI VIDEO</span>
+          <span>TEAM PROJECT</span>
+          <span>TEAM LEADER</span>
+          <span>CONTENT PRODUCTION</span>
         </div>
-        <span class="humane-hero-index" aria-hidden="true">PROJECT&nbsp; / &nbsp;01</span>
-      </section>
 
-      <section class="humane-section humane-intro" id="project-intro">
-        <div class="humane-section-heading">
-          <p class="humane-section-index">01&nbsp; — &nbsp;OVERVIEW</p>
-          <h2>프로젝트 소개</h2>
+        <a class="hm-button" href="#final-video">
+          최종 영상 감상하기 ↓
+        </a>
+      </div>
+
+      <figure class="hm-cover">
+        <img id="hm-cover" alt="HUMANE 대표 이미지">
+        <figcaption>HUMANE · AI CAMPAIGN FILM</figcaption>
+      </figure>
+    </section>
+
+    <!-- 01 PROJECT OVERVIEW -->
+
+    <section class="hm-section">
+      <div class="hm-heading">
+        <p class="hm-index">01 — PROJECT OVERVIEW</p>
+        <h2>프로젝트 개요</h2>
+      </div>
+
+      <div class="hm-overview">
+        <div>
+          <p class="hm-lead">
+            완벽함을 구매하는 순간,<br>
+            우리는 무엇을 잃어버리는가.
+          </p>
+
+          <p class="hm-copy" id="hm-intention"></p>
         </div>
-        <dl class="humane-facts">
+
+        <dl class="hm-facts">
           <div>
-            <dt>분류</dt>
-            <dd id="humane-fact-category"></dd>
+            <dt>PROJECT</dt>
+            <dd>HUMANE · 휴마네</dd>
           </div>
           <div>
-            <dt>유형</dt>
-            <dd id="humane-fact-type"></dd>
+            <dt>GENRE</dt>
+            <dd>AI 공익광고 캠페인</dd>
           </div>
           <div>
-            <dt>장르</dt>
-            <dd id="humane-fact-genre"></dd>
+            <dt>TEAM</dt>
+            <dd id="hm-team-size"></dd>
           </div>
           <div>
-            <dt>참여 인원</dt>
-            <dd id="humane-fact-team"></dd>
+            <dt>ROLE</dt>
+            <dd>팀장 · 4층 영상 제작</dd>
+          </div>
+          <div>
+            <dt>OUTPUT</dt>
+            <dd>본편 및 숏폼 영상</dd>
           </div>
         </dl>
-      </section>
+      </div>
 
-      <section class="humane-section humane-concept" aria-labelledby="concept-title">
-        <div class="humane-section-heading">
-          <p class="humane-section-index">02&nbsp; — &nbsp;THE IDEA</p>
-          <h2 id="concept-title">기획 의도</h2>
-        </div>
-        <p class="humane-concept-copy" id="humane-intention"></p>
-      </section>
+      <div class="hm-stats">
+        <article>
+          <span>TEAM MEMBERS</span>
+          <strong>05</strong>
+          <p>팀 프로젝트</p>
+        </article>
 
-      <section class="humane-section humane-role-section" aria-labelledby="role-title">
-        <div class="humane-section-heading">
-          <p class="humane-section-index">03&nbsp; — &nbsp;CONTRIBUTION</p>
-          <h2 id="role-title">담당 역할</h2>
-        </div>
-        <div class="humane-contributions" id="humane-contributions"></div>
-      </section>
+        <article>
+          <span>MAIN FILM</span>
+          <strong>02:52</strong>
+          <p>공익광고 본편</p>
+        </article>
 
-      <section class="humane-section humane-videos" aria-labelledby="videos-title">
-        <div class="humane-section-heading">
-          <p class="humane-section-index">04&nbsp; — &nbsp;WATCH</p>
-          <h2 id="videos-title">영상 결과물</h2>
-        </div>
-        <div class="humane-video-list" id="humane-video-list"></div>
-      </section>
-    </main>
+        <article>
+          <span>SHORT FORM</span>
+          <strong>00:56</strong>
+          <p>세로형 숏폼</p>
+        </article>
+      </div>
+    </section>
 
-    <footer class="humane-footer">
-      <a class="humane-wordmark" href="index.html">SUGYEONG<span>.</span></a>
-      <a href="index.html#work">BACK TO SELECTED WORK&nbsp; ↑</a>
-    </footer>
-  </body>
+    <!-- 02 PROJECT CONCEPT -->
+
+    <section class="hm-section">
+      <div class="hm-heading">
+        <p class="hm-index">02 — PROJECT CONCEPT</p>
+        <h2>완벽함을 판매하는 세계</h2>
+        <p class="hm-copy">
+          사회가 요구하는 감정, 외모, 가치와 기준을
+          상품으로 판매하는 가상의 백화점 HUMANE.
+          각 층을 방문할수록 주인공은 자신의 정체성을 잃어갑니다.
+        </p>
+      </div>
+
+      <div class="hm-floors">
+
+        <article class="hm-floor">
+          <span class="hm-floor-number">1F</span>
+          <div>
+            <h3>감정 매장</h3>
+            <p>강요된 미소와 감정의 상품화</p>
+          </div>
+          <span class="hm-floor-product">미소 미스트</span>
+        </article>
+
+        <article class="hm-floor">
+          <span class="hm-floor-number">2F</span>
+          <div>
+            <h3>외모 매장</h3>
+            <p>획일화된 아름다움과 외모의 기준</p>
+          </div>
+          <span class="hm-floor-product">완벽함 세럼</span>
+        </article>
+
+        <article class="hm-floor">
+          <span class="hm-floor-number">3F</span>
+          <div>
+            <h3>가치 매장</h3>
+            <p>인간의 가치를 등급으로 평가하는 사회</p>
+          </div>
+          <span class="hm-floor-product">인간 등급 카드</span>
+        </article>
+
+        <article class="hm-floor hm-floor-featured">
+          <span class="hm-floor-number">4F</span>
+          <div>
+            <span class="hm-role-label">MY PRODUCTION</span>
+            <h3>기준 매장</h3>
+            <p>사회가 정한 기준과 개인의 정체성 상실</p>
+          </div>
+          <span class="hm-floor-product">표준 가면</span>
+        </article>
+
+        <article class="hm-floor">
+          <span class="hm-floor-number">5F</span>
+          <div>
+            <h3>계산대</h3>
+            <p>모든 상품의 진짜 대가를 확인하는 순간</p>
+          </div>
+          <span class="hm-floor-product">최종 영수증</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 MY CONTRIBUTION -->
+
+    <section class="hm-section">
+      <div class="hm-heading">
+        <p class="hm-index">03 — MY CONTRIBUTION</p>
+        <h2>담당 역할 및 기여도</h2>
+        <p class="hm-copy">
+          팀장으로서 전체 프로젝트의 방향을 조율하고,
+          4층 기준 매장의 기획과 영상 제작을 담당했습니다.
+        </p>
+      </div>
+
+      <div class="hm-contributions" id="hm-contributions"></div>
+    </section>
+
+    <!-- 04 MY SCENE -->
+
+    <section class="hm-section">
+      <div class="hm-heading">
+        <p class="hm-index">04 — MY SCENE</p>
+        <h2>4F. 기준 매장</h2>
+        <p class="hm-copy">
+          사회가 정한 기준에 자신을 맞추는 과정에서
+          개인의 정체성이 사라지는 모습을 표준 가면으로 표현했습니다.
+        </p>
+      </div>
+
+      <div class="hm-scene-intro">
+        <p class="hm-index">THE STANDARD MASK</p>
+        <h3>표준 가면</h3>
+        <p>
+          가격은 0원.<br>
+          대가는 당신입니다.
+        </p>
+      </div>
+
+      <div class="hm-scene-grid">
+
+        <article class="hm-scene-card">
+          <div class="hm-scene-image" data-image="assets/humane-4f-entrance.png"></div>
+          <div class="hm-scene-copy">
+            <span>SCENE 01</span>
+            <h3>기준 매장 입구</h3>
+            <p>
+              버건디와 골드 컬러를 활용해
+              고급스럽지만 긴장감 있는 공간을 기획했습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="hm-scene-card">
+          <div class="hm-scene-image" data-image="assets/humane-4f-display.png"></div>
+          <div class="hm-scene-copy">
+            <span>SCENE 02</span>
+            <h3>표준 가면 진열대</h3>
+            <p>
+              도자기 가면과 금빛 균열을 통해
+              사회가 요구하는 완벽함의 이면을 표현했습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="hm-scene-card">
+          <div class="hm-scene-image" data-image="assets/humane-4f-experience.png"></div>
+          <div class="hm-scene-copy">
+            <span>SCENE 03</span>
+            <h3>가면 체험존</h3>
+            <p>
+              거울 앞에서 가면을 착용하는 장면을 통해
+              사회적 기준을 받아들이는 과정을 연출했습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="hm-scene-card">
+          <div class="hm-scene-image" data-image="assets/humane-4f-change.png"></div>
+          <div class="hm-scene-copy">
+            <span>SCENE 04</span>
+            <h3>정체성의 변화</h3>
+            <p>
+              가면이 얼굴에 스며들고 균열이 나타나는 연출로
+              개인의 정체성 상실을 시각화했습니다.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 05 FINAL VIDEO -->
+
+    <section class="hm-section" id="final-video">
+      <div class="hm-heading">
+        <p class="hm-index">05 — FINAL VIDEO</p>
+        <h2>최종 영상 결과물</h2>
+        <p class="hm-copy">
+          AI 공익광고 본편과 세로형 숏폼 영상입니다.
+          재생 버튼을 누르면 페이지에서 바로 감상할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="hm-videos" id="hm-videos"></div>
+    </section>
+
+    <!-- 06 PROJECT REVIEW -->
+
+    <section class="hm-section">
+      <div class="hm-heading">
+        <p class="hm-index">06 — PROJECT REVIEW</p>
+        <h2>프로젝트를 마치며</h2>
+      </div>
+
+      <div class="hm-review-grid">
+
+        <article>
+          <span>01 / TEAMWORK</span>
+          <h3>팀 프로젝트 관리</h3>
+          <p>
+            팀원별 역할을 조율하고 진행 상황을 공유하며
+            하나의 결과물을 완성하는 협업 과정을 경험했습니다.
+          </p>
+        </article>
+
+        <article>
+          <span>02 / AI PRODUCTION</span>
+          <h3>AI 콘텐츠 제작</h3>
+          <p>
+            이미지와 영상 생성 과정에서
+            캐릭터, 공간, 색감의 일관성을 유지하는 중요성을 배웠습니다.
+          </p>
+        </article>
+
+        <article>
+          <span>03 / STORYTELLING</span>
+          <h3>메시지와 시각적 연출</h3>
+          <p>
+            추상적인 사회적 메시지를 공간과 상품,
+            상징적인 장면으로 전달하는 방법을 고민했습니다.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="hm-end">
+      <div>
+        <p>THANK YOU FOR WATCHING</p>
+        <h2>완벽함의 대가는 무엇입니까?</h2>
+        <span>HUMANE · AI PUBLIC SERVICE CAMPAIGN</span>
+      </div>
+
+      <a href="index.html#work">
+        프로젝트 목록으로 돌아가기 ↗
+      </a>
+    </section>
+
+  </main>
+
+  <dialog class="hm-dialog" id="hm-dialog" aria-label="제작 이미지 확대 보기">
+    <form method="dialog">
+      <button class="hm-close" aria-label="닫기">×</button>
+    </form>
+    <img id="hm-dialog-image" alt="">
+  </dialog>
+
+  <footer class="hm-footer">
+    <a class="hm-wordmark" href="index.html">
+      SUGYEONG<span>.</span>
+    </a>
+
+    <p>HUMANE · TEAM PROJECT · AI VIDEO</p>
+
+    <a href="#humane-main">페이지 위로 ↑</a>
+  </footer>
+
+</body>
 </html>

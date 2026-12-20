@@ -1,129 +1,208 @@
-const cineMoodProject = window.PORTFOLIO_PROJECTS.find(
-  (project) => project.id === "cine-mood",
+
+const cineProject = window.PORTFOLIO_PROJECTS.find(
+  (project) => project.id === "cine-mood"
 );
 
-if (!cineMoodProject) {
-  throw new Error("CINÉ MOOD project data is missing from projects.js.");
+if (!cineProject) {
+  throw new Error("CINÉ MOOD project data is missing.");
 }
 
-document.title = `${cineMoodProject.englishTitle} — SUGYEONG.`;
-document.querySelector("#cine-mood-title").textContent =
-  cineMoodProject.englishTitle;
-document.querySelector("#cine-mood-subject").textContent =
-  cineMoodProject.subject;
-document.querySelector("#cine-mood-category").textContent =
-  cineMoodProject.category;
-document.querySelector("#cine-mood-type").textContent = cineMoodProject.type;
-document.querySelector("#cine-mood-scope").textContent = cineMoodProject.scope;
-document.querySelector("#cine-mood-tools").textContent =
-  cineMoodProject.tools.join(" · ");
+document.title = `${cineProject.englishTitle} — SUGYEONG.`;
 
-const cover = document.querySelector("#cine-mood-cover");
-cover.src = cineMoodProject.image;
-cover.alt = `${cineMoodProject.title} 대표 디자인 이미지`;
+const setCineText = (id, value) => {
+  const element = document.getElementById(id);
 
-document.querySelector("#cine-mood-concept").textContent =
-  cineMoodProject.concept;
-document.querySelector("#cine-mood-direction-copy").textContent =
-  cineMoodProject.designDirection;
+  if (element) {
+    element.textContent = value;
+  }
+};
 
-const palette = document.querySelector("#cine-mood-palette");
-cineMoodProject.palette.forEach((color) => {
+setCineText("cine-title", cineProject.englishTitle);
+setCineText("cine-subject", cineProject.subject);
+setCineText("cine-category", cineProject.category);
+setCineText("cine-type", cineProject.type);
+setCineText("cine-scope", cineProject.scope);
+setCineText("cine-tools", cineProject.tools.join(" · "));
+setCineText("cine-concept", cineProject.concept);
+setCineText("cine-direction", cineProject.designDirection);
+
+// 대표 이미지
+
+const cineCover = document.querySelector("#cine-cover");
+
+cineCover.src = cineProject.image;
+cineCover.alt = `${cineProject.title} 대표 디자인 이미지`;
+
+// 컬러 시스템
+
+const cinePalette = document.querySelector("#cine-palette");
+
+cineProject.palette.forEach((color) => {
   const item = document.createElement("div");
-  item.className = "cine-mood-color";
+  item.className = "cine-color";
 
   const swatch = document.createElement("span");
-  swatch.className = "cine-mood-color-swatch";
+  swatch.className = "cine-swatch";
   swatch.style.backgroundColor = color.hex;
   swatch.setAttribute("aria-label", `${color.name} ${color.hex}`);
 
   const name = document.createElement("span");
-  name.className = "cine-mood-color-name";
+  name.className = "cine-color-name";
   name.textContent = color.name;
 
   const value = document.createElement("span");
-  value.className = "cine-mood-color-value";
+  value.className = "cine-color-value";
   value.textContent = color.hex;
 
   item.append(swatch, name, value);
-  palette.append(item);
+  cinePalette.append(item);
 });
 
-const typography = document.querySelector("#cine-mood-typography");
-cineMoodProject.typography.forEach((style) => {
-  const item = document.createElement("div");
-  item.className = "cine-mood-type-item";
+// 타이포그래피
 
-  const name = document.createElement("h4");
-  name.textContent = style.name;
+const cineTypography = document.querySelector("#cine-typography");
+
+cineProject.typography.forEach((style) => {
+  const item = document.createElement("div");
+  item.className = "cine-type-item";
+
+  const title = document.createElement("h4");
+  title.textContent = style.name;
 
   const description = document.createElement("p");
   description.textContent = style.style;
 
-  item.append(name, description);
-  typography.append(item);
+  item.append(title, description);
+  cineTypography.append(item);
 });
 
-const flow = document.querySelector("#cine-mood-flow");
-cineMoodProject.bookingFlow.forEach((step, index) => {
+// 영화 예매 흐름
+
+const cineFlow = document.querySelector("#cine-flow");
+
+cineProject.bookingFlow.forEach((step, index) => {
   const item = document.createElement("li");
-  item.className = "cine-mood-flow-step";
 
   const number = document.createElement("span");
-  number.className = "cine-mood-number";
+  number.className = "cine-flow-number";
   number.textContent = String(index + 1).padStart(2, "0");
 
   const label = document.createElement("span");
-  label.className = "cine-mood-flow-label";
+  label.className = "cine-flow-label";
   label.textContent = step;
 
   item.append(number, label);
-  flow.append(item);
+  cineFlow.append(item);
 });
 
-const results = document.querySelector("#cine-mood-results");
-const imageDialog = document.querySelector("#cine-mood-image-dialog");
-const dialogImage = document.querySelector("#cine-mood-dialog-image");
-cineMoodProject.designScreens.forEach((screen, index) => {
-  const resultItem = document.createElement("li");
-  resultItem.className = `cine-mood-result${index === 0 ? " cine-mood-result-featured" : ""}`;
+// 디자인 결과물
+
+const cineEnglishTitles = [
+  "HOME",
+  "MOVIE",
+  "BOOKING",
+  "SEAT",
+  "PAYMENT",
+  "COMPLETE",
+  "EVENT"
+];
+
+const cineResults = document.querySelector("#cine-results");
+
+const cineDialog = document.querySelector("#cine-image-dialog");
+
+const cineDialogImage = document.querySelector("#cine-dialog-image");
+
+cineProject.designScreens.forEach((screen, index) => {
+  const item = document.createElement("li");
+  item.className = "cine-result";
 
   const imageButton = document.createElement("button");
-  imageButton.className = "cine-mood-result-image-button";
+  imageButton.className = "cine-image-button";
   imageButton.type = "button";
-  imageButton.setAttribute("aria-label", `${screen.title} 화면 크게 보기`);
+
+  imageButton.setAttribute(
+    "aria-label",
+    `${screen.title} 화면 크게 보기`
+  );
 
   const image = document.createElement("img");
-  image.className = "cine-mood-result-image";
   image.src = screen.image;
-  image.alt = `${screen.title} 디자인 결과물`;
+  image.alt = `${screen.title} 디자인 화면`;
   image.loading = "lazy";
   image.decoding = "async";
-  imageButton.append(image);
 
-  const resultNumber = document.createElement("span");
-  resultNumber.className = "cine-mood-number";
-  resultNumber.textContent = String(index + 1).padStart(2, "0");
+  const zoom = document.createElement("span");
+  zoom.className = "cine-zoom";
+  zoom.textContent = "↗";
+  zoom.setAttribute("aria-hidden", "true");
+
+  imageButton.append(image, zoom);
+
+  const copy = document.createElement("div");
+  copy.className = "cine-result-copy";
+
+  const number = document.createElement("p");
+  number.className = "cine-result-number";
+  number.textContent =
+    `SCREEN / ${String(index + 1).padStart(2, "0")}`;
 
   const title = document.createElement("h3");
-  title.textContent = screen.title;
+  title.textContent = cineEnglishTitles[index] || screen.title;
+
+  const korean = document.createElement("span");
+  korean.textContent = screen.title;
+
+  title.append(korean);
 
   const purpose = document.createElement("p");
-  purpose.className = "cine-mood-result-purpose";
+  purpose.className = "cine-result-purpose";
   purpose.textContent = screen.purpose;
 
-  imageButton.addEventListener("click", () => {
-    dialogImage.src = image.src;
-    dialogImage.alt = image.alt;
-    imageDialog.showModal();
-  });
+  copy.append(number, title, purpose);
 
-  resultItem.append(imageButton, resultNumber, title, purpose);
-  results.append(resultItem);
+  item.append(imageButton, copy);
+
+  cineResults.append(item);
+
+  // 이미지 확대
+
+  imageButton.addEventListener("click", () => {
+    cineDialogImage.src = image.src;
+    cineDialogImage.alt = image.alt;
+
+    cineDialog.showModal();
+  });
 });
 
-imageDialog.addEventListener("click", (event) => {
-  if (event.target === imageDialog) {
-    imageDialog.close();
+// 확대 화면 바깥 클릭 시 닫기
+
+cineDialog.addEventListener("click", (event) => {
+  if (event.target === cineDialog) {
+    cineDialog.close();
   }
+});
+
+cineDialog.addEventListener("close", () => {
+  cineDialogImage.removeAttribute("src");
+});
+
+// 페이지 내부 부드러운 이동
+
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    const target = document.querySelector(
+      link.getAttribute("href")
+    );
+
+    if (target) {
+      event.preventDefault();
+
+      target.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "auto"
+          : "smooth"
+      });
+    }
+  });
 });

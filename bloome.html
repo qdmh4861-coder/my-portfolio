@@ -1,112 +1,249 @@
+
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F8F5EF" />
-    <meta
-      name="description"
-      content="BLOOMÉ 꽃다발 판매 및 구독 서비스 UI/UX 디자인 프로젝트."
-    />
-    <title>BLOOMÉ — SUGYEONG.</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="bloome.css" />
-    <script src="projects.js" defer></script>
-    <script src="bloome-detail.js" defer></script>
-  </head>
-  <body class="bloome-page">
-    <a class="skip-link" href="#bloome-main">본문으로 바로가기</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F5EF">
+  <title>BLOOMÉ — SUGYEONG.</title>
 
-    <header class="bloome-header">
-      <a class="bloome-wordmark" href="index.html">SUGYEONG<span>.</span></a>
-      <a class="bloome-back-link" href="index.html#work">
-        <span aria-hidden="true">←</span> BACK TO WORK
-      </a>
-    </header>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <main id="bloome-main">
-      <section class="bloome-hero" aria-labelledby="bloome-title">
-        <div class="bloome-hero-copy">
-          <p class="bloome-overline">PERSONAL UI/UX PROJECT</p>
-          <p class="bloome-korean-name" id="bloome-korean-name"></p>
-          <h1 id="bloome-title"></h1>
-          <p class="bloome-subtitle" id="bloome-subject"></p>
-          <div class="bloome-project-meta">
-            <span id="bloome-category"></span>
-            <span id="bloome-type"></span>
-            <span id="bloome-scope"></span>
-            <span id="bloome-tools"></span>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="bloome.css">
+
+  <script src="projects.js" defer></script>
+  <script src="bloome-detail.js" defer></script>
+</head>
+
+<body class="bloome-page">
+
+  <header class="bloome-header">
+    <a class="bloome-wordmark" href="index.html">
+      SUGYEONG<span>.</span>
+    </a>
+    <a class="bloome-back-link" href="index.html#work">
+      ← WORK로 돌아가기
+    </a>
+  </header>
+
+  <main id="bloome-main">
+
+    <!-- MAIN VISUAL -->
+
+    <section class="bloome-hero">
+      <div class="bloome-hero-copy">
+        <p class="bloome-overline">PERSONAL PROJECT / UI UX DESIGN</p>
+        <p class="bloome-korean-name" id="bloome-korean-name"></p>
+        <h1 id="bloome-title"></h1>
+        <p class="bloome-subtitle" id="bloome-subject"></p>
+
+        <p class="bloome-hero-message">
+          꽃이 함께하는 일상,<br>
+          마음을 전하는 가장 아름다운 방법.
+        </p>
+
+        <div class="bloome-project-meta">
+          <span id="bloome-category"></span>
+          <span id="bloome-type"></span>
+          <span id="bloome-scope"></span>
+          <span id="bloome-tools"></span>
+        </div>
+
+        <a class="bloome-button" href="#design-screens">
+          디자인 결과물 보기 ↓
+        </a>
+      </div>
+
+      <figure class="bloome-cover-frame">
+        <img id="bloome-cover" alt="">
+        <figcaption>FIGMA · UI/UX DESIGN PROJECT</figcaption>
+      </figure>
+    </section>
+
+    <!-- 01 PROJECT OVERVIEW -->
+
+    <section class="bloome-section" id="overview">
+      <div class="bloome-section-heading">
+        <p class="bloome-section-index">01 — PROJECT OVERVIEW</p>
+        <h2>프로젝트 개요</h2>
+      </div>
+
+      <div class="bloome-overview-grid">
+        <div>
+          <p class="bloome-lead">
+            일상에 꽃을 더하는 특별한 경험
+          </p>
+          <p class="bloome-copy" id="bloome-concept"></p>
+        </div>
+
+        <dl class="bloome-facts">
+          <div>
+            <dt>PROJECT</dt>
+            <dd>BLOOMÉ · 블루메</dd>
           </div>
-        </div>
-        <figure class="bloome-cover-frame">
-          <img id="bloome-cover" alt="" />
-        </figure>
-      </section>
-
-      <section class="bloome-section bloome-intro" aria-labelledby="bloome-intro-title">
-        <div class="bloome-section-heading">
-          <p class="bloome-section-index">01&nbsp; — &nbsp;PROJECT</p>
-          <h2 id="bloome-intro-title">프로젝트 소개</h2>
-        </div>
-        <p class="bloome-copy" id="bloome-concept"></p>
-        <p class="bloome-copy bloome-copy-secondary" id="bloome-design-direction"></p>
-      </section>
-
-      <section class="bloome-section bloome-visual-system" aria-labelledby="bloome-visual-title">
-        <div class="bloome-section-heading">
-          <p class="bloome-section-index">02&nbsp; — &nbsp;VISUAL SYSTEM</p>
-          <h2 id="bloome-visual-title">컬러 및 타이포그래피</h2>
-        </div>
-        <div class="bloome-visual-grid">
-          <div class="bloome-palette-panel">
-            <h3>COLOR PALETTE</h3>
-            <div class="bloome-palette" id="bloome-palette"></div>
+          <div>
+            <dt>TYPE</dt>
+            <dd>PERSONAL PROJECT</dd>
           </div>
-          <div class="bloome-type-panel">
-            <h3>TYPOGRAPHY</h3>
-            <div class="bloome-typography" id="bloome-typography"></div>
+          <div>
+            <dt>ROLE</dt>
+            <dd>서비스 기획 · UI/UX 디자인</dd>
           </div>
-        </div>
-      </section>
+          <div>
+            <dt>TOOLS</dt>
+            <dd>Figma</dd>
+          </div>
+          <div>
+            <dt>OUTPUT</dt>
+            <dd>UI 디자인 6개 화면</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-      <section class="bloome-section bloome-flow-section" aria-labelledby="bloome-flow-title">
-        <div class="bloome-section-heading">
-          <p class="bloome-section-index">03&nbsp; — &nbsp;USER JOURNEY</p>
-          <h2 id="bloome-flow-title">사용자 구매 흐름</h2>
-        </div>
-        <ol class="bloome-flow" id="bloome-flow"></ol>
-      </section>
+    <!-- 02 DESIGN CONCEPT -->
 
-      <section class="bloome-section bloome-results-section" aria-labelledby="bloome-results-title">
-        <div class="bloome-section-heading">
-          <p class="bloome-section-index">04&nbsp; — &nbsp;DESIGN OUTPUT</p>
-          <h2 id="bloome-results-title">디자인 결과물</h2>
-          <p class="bloome-results-note">꽃을 탐색하고 주문을 완료하는 흐름을 화면별로 담았습니다.</p>
-        </div>
-        <ol class="bloome-results" id="bloome-results"></ol>
-      </section>
-    </main>
+    <section class="bloome-section">
+      <div class="bloome-section-heading">
+        <p class="bloome-section-index">02 — DESIGN CONCEPT</p>
+        <h2>자연스럽고 따뜻한 디자인</h2>
+        <p class="bloome-copy" id="bloome-design-direction"></p>
+      </div>
 
-    <dialog
-      class="bloome-image-dialog"
-      id="bloome-image-dialog"
-      aria-label="디자인 결과물 크게 보기"
-    >
-      <form method="dialog">
-        <button class="bloome-image-dialog-close" aria-label="확대 이미지 닫기">×</button>
-      </form>
-      <img id="bloome-dialog-image" alt="" />
-    </dialog>
+      <div class="bloome-card-grid bloome-concept-grid">
+        <article>
+          <span>01</span>
+          <h3>EMOTIONAL</h3>
+          <p>꽃의 아름다움을 중심으로 따뜻한 브랜드 감성을 전달합니다.</p>
+        </article>
 
-    <footer class="bloome-footer">
-      <a class="bloome-wordmark" href="index.html">SUGYEONG<span>.</span></a>
-      <a href="index.html#work">BACK TO SELECTED WORK&nbsp; ↑</a>
-    </footer>
-  </body>
+        <article>
+          <span>02</span>
+          <h3>SIMPLE</h3>
+          <p>상품 탐색과 구매 과정이 복잡하지 않도록 구성합니다.</p>
+        </article>
+
+        <article>
+          <span>03</span>
+          <h3>NATURAL</h3>
+          <p>자연을 연상시키는 컬러와 여백으로 편안함을 표현합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 DESIGN SYSTEM -->
+
+    <section class="bloome-section">
+      <div class="bloome-section-heading">
+        <p class="bloome-section-index">03 — DESIGN SYSTEM</p>
+        <h2>컬러 및 타이포그래피</h2>
+      </div>
+
+      <div class="bloome-visual-grid">
+        <article class="bloome-palette-panel">
+          <p class="bloome-small-label">COLOR IDENTITY</p>
+          <h3>Color Palette</h3>
+          <div class="bloome-palette" id="bloome-palette"></div>
+        </article>
+
+        <article class="bloome-type-panel">
+          <p class="bloome-small-label">TYPE IDENTITY</p>
+          <h3>Typography</h3>
+          <p class="bloome-type-sample">BLOOMÉ</p>
+          <div id="bloome-typography"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 USER FLOW -->
+
+    <section class="bloome-section">
+      <div class="bloome-section-heading">
+        <p class="bloome-section-index">04 — USER FLOW</p>
+        <h2>사용자 구매 흐름</h2>
+        <p class="bloome-copy">
+          상품 탐색부터 주문 완료까지 자연스럽게 이어지는 사용자 경험을 설계했습니다.
+        </p>
+      </div>
+
+      <ol class="bloome-flow" id="bloome-flow"></ol>
+    </section>
+
+    <!-- 05 DESIGN SCREENS -->
+
+    <section class="bloome-section" id="design-screens">
+      <div class="bloome-section-heading">
+        <p class="bloome-section-index">05 — DESIGN SCREENS</p>
+        <h2>주요 디자인 결과물</h2>
+        <p class="bloome-copy">
+          Figma로 제작한 6개의 디자인 화면입니다.
+          이미지를 클릭하면 전체 화면을 크게 볼 수 있습니다.
+        </p>
+      </div>
+
+      <ol class="bloome-results" id="bloome-results"></ol>
+    </section>
+
+    <!-- 06 PROJECT REVIEW -->
+
+    <section class="bloome-section">
+      <div class="bloome-section-heading">
+        <p class="bloome-section-index">06 — PROJECT REVIEW</p>
+        <h2>프로젝트를 마치며</h2>
+      </div>
+
+      <div class="bloome-card-grid bloome-concept-grid">
+        <article>
+          <span>01 / DESIGN</span>
+          <h3>브랜드 아이덴티티</h3>
+          <p>서비스의 감성을 컬러와 이미지, 타이포그래피를 통해 일관되게 표현했습니다.</p>
+        </article>
+
+        <article>
+          <span>02 / UX</span>
+          <h3>사용자 중심 설계</h3>
+          <p>상품 탐색부터 주문 완료까지 연결되는 사용자 흐름을 설계했습니다.</p>
+        </article>
+
+        <article>
+          <span>03 / NEXT STEP</span>
+          <h3>향후 개선 방향</h3>
+          <p>반응형 디자인과 구독 서비스 세부 화면, 웹 퍼블리싱으로 확장하고자 합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bloome-end">
+      <div>
+        <p>THANK YOU FOR WATCHING</p>
+        <h2>꽃이 함께하는 아름다운 일상.</h2>
+        <span>BLOOMÉ · UI/UX DESIGN PROJECT</span>
+      </div>
+      <a href="index.html#work">프로젝트 목록으로 돌아가기 ↗</a>
+    </section>
+
+  </main>
+
+  <dialog class="bloome-image-dialog"
+          id="bloome-image-dialog"
+          aria-label="디자인 결과물 크게 보기">
+    <form method="dialog">
+      <button class="bloome-image-dialog-close"
+              aria-label="확대 이미지 닫기">×</button>
+    </form>
+    <img id="bloome-dialog-image" alt="">
+  </dialog>
+
+  <footer class="bloome-footer">
+    <a class="bloome-wordmark" href="index.html">
+      SUGYEONG<span>.</span>
+    </a>
+    <p>BLOOMÉ · PERSONAL UI/UX PROJECT</p>
+    <a href="#bloome-main">페이지 위로 ↑</a>
+  </footer>
+
+</body>
 </html>
