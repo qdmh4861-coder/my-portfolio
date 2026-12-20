@@ -8,6 +8,15 @@ window.PORTFOLIO_PROJECTS = [
     detailPage: "ongyeol.html",
     websiteUrl: "https://uiwhinabe.github.io/ONGYEOL/",
   },
+    {
+    id: "undefined",
+    title: "UNDEFINED (전시회)",
+    category: "WEB",
+    type: "PERSONAL PROJECT",
+    image: "assets/undefined-home.png",
+    detailPage: "undefined.html",
+    websiteUrl: "https://qdmh4861-coder.github.io/UNDEFINED/"
+  },
   {
     id: "humane",
     title: "휴마네 (HUMANE)",

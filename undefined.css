@@ -1,0 +1,177 @@
+
+body.undefined-page {
+  background: #100b0b;
+  color: #eee7df;
+}
+
+.undefined-page .ongyeol-header,
+.undefined-page .ongyeol-hero,
+.undefined-page .ongyeol-section,
+.undefined-page .ongyeol-footer {
+  background: #100b0b;
+  color: #eee7df;
+  border-color: #51352c;
+}
+
+.undefined-page h1,
+.undefined-page h2,
+.undefined-page h3,
+.undefined-page strong,
+.undefined-page dd,
+.undefined-page .ongyeol-wordmark {
+  color: #f3e8d9;
+}
+
+.undefined-page p,
+.undefined-page li,
+.undefined-page small,
+.undefined-page dt,
+.undefined-page figcaption {
+  color: #c4b6ac;
+}
+
+.undefined-page .ongyeol-eyebrow,
+.undefined-page .ongyeol-korean-name,
+.undefined-page .ongyeol-section-index,
+.undefined-page .ongyeol-screen-index,
+.undefined-page .ongyeol-system-label,
+.undefined-page .ongyeol-review-index,
+.undefined-page .ongyeol-wordmark span {
+  color: #c4a16b;
+}
+
+.undefined-page .ongyeol-back-link,
+.undefined-page .ongyeol-text-link,
+.undefined-page .ongyeol-footer a {
+  color: #c4a16b;
+}
+
+.undefined-page .ongyeol-button-dark {
+  background: #640e18;
+  color: #fff;
+  border: 1px solid #a77c50;
+}
+
+.undefined-page .ongyeol-button-dark:hover {
+  background: #a71929;
+}
+
+.undefined-page .ongyeol-hero h1 {
+  font-size: clamp(44px, 6vw, 110px);
+  letter-spacing: -0.045em;
+}
+
+.undefined-page .ongyeol-section {
+  border-top: 1px solid #51352c;
+}
+
+.undefined-page .ongyeol-goal-list article,
+.undefined-page .ongyeol-system-block,
+.undefined-page .ongyeol-review-item,
+.undefined-page .ongyeol-journey > div {
+  background: #1b1011;
+  border-color: #51352c;
+  color: #eee7df;
+}
+
+.undefined-page .ongyeol-facts > div,
+.undefined-page .ongyeol-contribution-list li {
+  border-color: #51352c;
+}
+
+.undefined-page .ongyeol-contribution-list b,
+.undefined-page .ongyeol-contribution-list span,
+.undefined-page .ongyeol-goal-list article > span,
+.undefined-page .ongyeol-journey-arrow {
+  color: #c4a16b;
+}
+
+.undefined-page .ongyeol-links {
+  background: linear-gradient(
+    120deg,
+    #240b0e,
+    #640e18,
+    #100b0b
+  );
+  color: #fff;
+}
+
+.undefined-page .ongyeol-button-light {
+  background: #c4a16b;
+  color: #100b0b;
+}
+
+.undefined-page .ongyeol-button-outline {
+  color: #eee7df;
+  border-color: #c4a16b;
+}
+
+.undefined-page .undefined-hero-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.undefined-page .undefined-screen {
+  display: block;
+  position: relative;
+  height: 450px;
+  overflow: hidden;
+  background: #080606;
+  border: 1px solid #51352c;
+}
+
+.undefined-page .undefined-screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s ease;
+}
+
+.undefined-page .undefined-screen:hover img {
+  transform: scale(1.025);
+}
+
+.undefined-colors {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.undefined-colors > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.undefined-colors span {
+  display: block;
+  height: 90px;
+  border: 1px solid #624b3c;
+}
+
+.undefined-colors strong {
+  font-size: 14px;
+}
+
+.undefined-colors small {
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .undefined-page .undefined-hero-image img {
+    height: 300px;
+  }
+
+  .undefined-page .undefined-screen {
+    height: 320px;
+  }
+
+  .undefined-colors {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
