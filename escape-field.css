@@ -1,0 +1,230 @@
+.escape-page {
+  --hm-bg: #130d0d;
+  --hm-panel: #211516;
+  --hm-gold: #c6a36a;
+  --hm-light-gold: #f0dfc2;
+  --hm-wine: #701a27;
+  --hm-text: #f2ece5;
+  --hm-muted: #c0b2a7;
+  --hm-line: #513638;
+  min-width: 320px;
+  background:
+    radial-gradient(ellipse at 92% 4%, rgb(112 26 39 / 13%), transparent 28rem),
+    var(--hm-bg);
+  color: var(--hm-text);
+  word-break: keep-all;
+}
+
+.escape-page .escape-skip {
+  background: var(--hm-gold);
+  color: var(--hm-bg);
+}
+
+.escape-page .hm-header,
+.escape-page .hm-footer {
+  border-color: var(--hm-line);
+}
+
+.escape-page .hm-back:hover,
+.escape-page .hm-index,
+.escape-page .hm-meta span,
+.escape-page .escape-direction-grid article > span {
+  color: var(--hm-gold);
+}
+
+.escape-page .hm-hero {
+  max-width: 1600px;
+}
+
+.escape-page .hm-hero h1 {
+  color: var(--hm-light-gold);
+  font-size: clamp(54px, 7.2vw, 108px);
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.escape-page .hm-subtitle {
+  color: var(--hm-light-gold);
+}
+
+.escape-page .hm-button {
+  background: var(--hm-wine);
+  color: var(--hm-light-gold) !important;
+  border: 1px solid var(--hm-gold);
+}
+
+.escape-page .hm-button:hover {
+  background: #8c2533;
+}
+
+.escape-page .escape-cover img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0a0809;
+  border-color: var(--hm-line);
+}
+
+.escape-page .escape-cover figcaption {
+  color: var(--hm-muted);
+}
+
+.escape-page .escape-section {
+  border-color: var(--hm-line);
+}
+
+.escape-page .escape-section .hm-heading h2 {
+  color: var(--hm-light-gold);
+}
+
+.escape-intention {
+  max-width: 980px;
+  padding: clamp(26px, 5vw, 58px);
+  border: 1px solid var(--hm-line);
+  border-left: 3px solid var(--hm-gold);
+  background: linear-gradient(115deg, rgb(112 26 39 / 30%), rgb(33 21 22 / 88%) 52%);
+}
+
+.escape-quote {
+  margin: 0 0 22px;
+  color: var(--hm-light-gold);
+  font-family: "Bodoni Moda", "Noto Sans KR", serif;
+  font-size: clamp(23px, 3vw, 38px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.6;
+}
+
+.escape-direction-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.escape-direction-grid article {
+  min-width: 0;
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid var(--hm-line);
+  border-top: 2px solid var(--hm-gold);
+  background: var(--hm-panel);
+}
+
+.escape-direction-grid article > span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.escape-direction-grid h3 {
+  margin: 18px 0 10px;
+  color: var(--hm-light-gold);
+  font-size: clamp(16px, 1.7vw, 20px);
+}
+
+.escape-direction-grid p {
+  color: var(--hm-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.escape-scene-grid {
+  gap: 22px;
+}
+
+.escape-scene-visual {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #090708;
+}
+
+.escape-scene-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.escape-page .hm-scene-card {
+  border-color: var(--hm-line);
+  background: var(--hm-panel);
+}
+
+.escape-page .hm-scene-copy span {
+  color: var(--hm-gold);
+}
+
+.escape-page .hm-scene-copy h3 {
+  color: var(--hm-light-gold);
+}
+
+.escape-page .hm-scene-copy p {
+  color: var(--hm-muted);
+}
+
+.escape-videos {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.escape-videos .hm-video-card {
+  width: min(100%, 1080px);
+  border-color: var(--hm-line);
+}
+
+.escape-videos .hm-video-frame {
+  aspect-ratio: 16 / 9;
+}
+
+.escape-videos .hm-video-copy h3 {
+  color: var(--hm-light-gold);
+}
+
+.escape-videos .hm-video-copy p {
+  color: var(--hm-muted);
+}
+
+.escape-end {
+  background: linear-gradient(112deg, #5b1722, #2b1718 72%, #171011);
+  color: var(--hm-text);
+}
+
+.escape-end h2 {
+  color: var(--hm-light-gold);
+}
+
+.escape-end a {
+  background: var(--hm-gold);
+  color: var(--hm-bg);
+}
+
+.escape-page .hm-footer p,
+.escape-page .hm-footer > a:last-child {
+  color: var(--hm-muted);
+}
+
+.escape-page a:focus-visible,
+.escape-page button:focus-visible,
+.escape-page video:focus-visible {
+  outline: 2px solid var(--hm-gold);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1000px) {
+  .escape-direction-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .escape-page .hm-hero h1 {
+    font-size: clamp(50px, 12vw, 82px);
+  }
+
+  .escape-direction-grid {
+    gap: 12px;
+  }
+
+  .escape-page .escape-cover figcaption {
+    font-size: 9px;
+    letter-spacing: 0.12em;
+  }
+}

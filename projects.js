@@ -29,6 +29,25 @@ window.PORTFOLIO_PROJECTS = [
     videos: [{ title: "본편", src: "assets/videos/seoul-forest.mp4" }],
   },
   {
+    id: "escape-field",
+    title: "ESCAPE FIELD",
+    englishTitle: "ESCAPE FIELD",
+    category: "VIDEO",
+    type: "PERSONAL PROJECT",
+    genre: "AI 방탈출 프로모션 영상",
+    image: "assets/escape-field-cover.jpg",
+    detailPage: "escape-field.html",
+    videos: [
+      {
+        title: "FINAL FILM",
+        src: "assets/videos/escape-field.mp4",
+        resolution: "1280 × 720",
+        aspectRatio: "16:9",
+        duration: "00:27",
+      },
+    ],
+  },
+  {
     id: "humane",
     title: "휴마네 (HUMANE)",
     englishTitle: "HUMANE",
