@@ -48,6 +48,26 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
+    id: "quokka",
+    title: "배달 음식이 나를 평가함",
+    englishTitle: "QUOKKA SHORT FILM",
+    category: "VIDEO",
+    type: "PERSONAL PROJECT",
+    genre: "쿼카 AI 숏폼 영상",
+    image: "assets/quokka-cover.jpg",
+    detailPage: "quokka.html",
+    videos: [
+      {
+        title: "FINAL SHORT FORM",
+        src: "assets/videos/quokka-shortform.mp4",
+        poster: "assets/quokka-cover.jpg",
+        resolution: "1080 × 1920",
+        aspectRatio: "9:16",
+        duration: "00:24",
+      },
+    ],
+  },
+  {
     id: "humane",
     title: "휴마네 (HUMANE)",
     englishTitle: "HUMANE",
