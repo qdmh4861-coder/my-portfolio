@@ -55,6 +55,34 @@
       </figure>
     </section>
 
+    <section class="ongyeol-section undefined-preview" aria-labelledby="undefined-preview-title">
+      <div class="undefined-preview-content">
+        <p class="ongyeol-section-index">EXHIBITION / PREVIEW</p>
+        <h2 id="undefined-preview-title">EXHIBITION PREVIEW</h2>
+        <p>UNDEFINED 전시의 공간과 장면을 영상으로 만나보세요.</p>
+        <button class="ongyeol-button ongyeol-button-dark undefined-preview-button" type="button" data-open-film>
+          영상 보기 <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="undefined-film-dialog" aria-labelledby="undefined-film-dialog-title">
+      <div class="undefined-film-dialog-panel">
+        <div class="undefined-film-dialog-heading">
+          <h2 id="undefined-film-dialog-title">EXHIBITION FILM</h2>
+          <button class="undefined-film-dialog-close" type="button" aria-label="영상 팝업 닫기" data-close-film>
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="undefined-film-media">
+          <video class="undefined-film-player" controls playsinline preload="metadata" aria-label="UNDEFINED 전시회 영상">
+          <source src="assets/videos/undefined-video.mp4" type="video/mp4">
+          브라우저가 HTML 동영상을 지원하지 않습니다.
+          </video>
+        </div>
+      </div>
+    </dialog>
+
     <section class="ongyeol-section ongyeol-overview" id="overview">
       <div class="ongyeol-section-heading">
         <p class="ongyeol-section-index">02 — PROJECT OVERVIEW</p>
@@ -342,5 +370,35 @@
     <a href="#undefined-main">페이지 위로 ↑</a>
   </footer>
 
+  <script>
+    (() => {
+      const dialog = document.querySelector('.undefined-film-dialog');
+      const video = dialog.querySelector('.undefined-film-player');
+      const openButton = document.querySelector('[data-open-film]');
+      const closeButton = dialog.querySelector('[data-close-film]');
+
+      openButton.addEventListener('click', () => {
+        if (!dialog.open) dialog.showModal();
+        video.play().catch(() => {
+          // Keep the native controls available if playback is blocked by the browser.
+        });
+      });
+
+      const closeFilm = () => {
+        video.pause();
+        video.currentTime = 0;
+        dialog.close();
+      };
+
+      closeButton.addEventListener('click', closeFilm);
+      dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) closeFilm();
+      });
+      dialog.addEventListener('close', () => {
+        video.pause();
+        video.currentTime = 0;
+      });
+    })();
+  </script>
 </body>
 </html>
