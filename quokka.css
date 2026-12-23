@@ -201,7 +201,14 @@
 }
 
 .quokka-end h2 {
-  color: var(--hm-light-gold);
+  color: #593629;
+  opacity: 1;
+}
+
+.quokka-end > div > p,
+.quokka-end > div > span {
+  color: #80553f;
+  opacity: 1;
 }
 
 .quokka-end a {
