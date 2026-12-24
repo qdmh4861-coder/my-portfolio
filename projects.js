@@ -5,7 +5,7 @@ window.PORTFOLIO_PROJECTS = [
     englishTitle: "NIGHT BITE",
     category: "WEB",
     type: "PERSONAL PROJECT",
-    image: "assets/night-bite.png",
+    image: "assets/night-bite-cover.png",
     detailPage: "night-bite.html",
     websiteUrl: "https://qdmh4861-coder.github.io/NIGHT-BITE/",
     description: "늦은 밤에도 메뉴 탐색부터 주문과 배달 현황까지 편리하게 이어지는 심야 음식 배달 플랫폼입니다.",
@@ -20,9 +20,9 @@ window.PORTFOLIO_PROJECTS = [
       { name: "GOLD", hex: "#FFC857" },
     ],
     screens: [
-      { title: "HOME / DISCOVER", image: "assets/night-bite-home.png" },
-      { title: "STORE / MENU", image: "assets/night-bite-menu.png" },
-      { title: "ORDER / DELIVERY", image: "assets/night-bite-order.png" },
+      { title: "PC", image: "assets/night-bite-desktop.png" },
+      { title: "TABLET", image: "assets/night-bite-tablet.png" },
+      { title: "MOBILE", image: "assets/night-bite-mobile.png" },
     ],
   },
   {
