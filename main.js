@@ -111,8 +111,9 @@ const projectCount = document.querySelector("#project-count");
 const filterButtons = document.querySelectorAll(".filter-button");
 
 function createProjectCard(project) {
-  const card = document.createElement(project.url || project.detailPage ? "a" : "article");
+  const card = document.createElement(project.url || project.detailPage || project.websiteUrl ? "a" : "article");
   card.className = "project-card";
+  if (project.id === "night-bite") card.classList.add("project-card--night-bite");
   card.dataset.category = project.category;
 
   if (project.url) {
@@ -121,6 +122,10 @@ function createProjectCard(project) {
     card.rel = "noopener noreferrer";
   } else if (project.detailPage) {
     card.href = project.detailPage;
+  } else if (project.websiteUrl) {
+    card.href = project.websiteUrl;
+    card.target = "_blank";
+    card.rel = "noopener noreferrer";
   }
 
   const artwork = document.createElement("div");
@@ -131,6 +136,18 @@ function createProjectCard(project) {
     const image = document.createElement("img");
     image.src = project.image;
     image.alt = `${project.title} 프로젝트 대표 이미지`;
+    if (project.id === "night-bite") {
+      image.addEventListener("error", () => {
+        artwork.classList.remove("project-art--image");
+        artwork.setAttribute("aria-hidden", "true");
+        const shape = document.createElement("span");
+        shape.className = "project-art__shape";
+        const wordmark = document.createElement("span");
+        wordmark.className = "project-art__wordmark";
+        wordmark.textContent = project.englishTitle || project.title;
+        artwork.replaceChildren(shape, wordmark);
+      }, { once: true });
+    }
     artwork.append(image);
   } else if (project.videoPreview) {
     artwork.classList.add("project-art--video");
@@ -168,22 +185,37 @@ function createProjectCard(project) {
   title.textContent = project.title;
   titleGroup.append(title);
 
+  if (project.description) {
+    const description = document.createElement("p");
+    description.className = "project-description";
+    description.textContent = project.description;
+    titleGroup.append(description);
+
+    const websiteLabel = document.createElement("span");
+    websiteLabel.className = "project-website-label";
+    websiteLabel.textContent = "VISIT WEBSITE";
+    titleGroup.append(websiteLabel);
+  }
+
   const metadata = document.createElement("div");
   metadata.className = "project-meta";
 
-  if (project.type) {
+  if (project.type && !project.description) {
     const type = document.createElement("span");
     type.className = "project-type";
     type.textContent = project.type;
     metadata.append(type);
   }
 
-  const category = document.createElement("span");
-  category.className = "project-category";
-  category.textContent = project.category;
-  metadata.append(category);
+  if (!project.description) {
+    const category = document.createElement("span");
+    category.className = "project-category";
+    category.textContent = project.category;
+    metadata.append(category);
+  }
 
-  details.append(titleGroup, metadata);
+  details.append(titleGroup);
+  if (!project.description) details.append(metadata);
   card.append(artwork, details);
   return card;
 }

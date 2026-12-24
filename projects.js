@@ -1,5 +1,31 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    id: "night-bite",
+    title: "NIGHT BITE",
+    englishTitle: "NIGHT BITE",
+    category: "WEB",
+    type: "PERSONAL PROJECT",
+    image: "assets/night-bite.png",
+    detailPage: "night-bite.html",
+    websiteUrl: "https://qdmh4861-coder.github.io/NIGHT-BITE/",
+    description: "늦은 밤에도 메뉴 탐색부터 주문과 배달 현황까지 편리하게 이어지는 심야 음식 배달 플랫폼입니다.",
+    concept: "다크 모드와 오렌지 포인트 컬러를 활용해 브랜드의 개성을 표현하고, 메뉴 탐색부터 주문 및 배달 현황까지 연결되는 사용자 경험을 구현했습니다.",
+    features: [
+      "카테고리별 음식 및 매장 탐색", "검색 및 필터링", "심야 할인 및 쿠폰", "야식 추천 룰렛",
+      "매장 및 메뉴 상세", "찜 및 장바구니", "모의 주문 및 결제", "배달 현황 시뮬레이션", "마이페이지 및 고객지원",
+    ],
+    palette: [
+      { name: "DARK", hex: "#121212" },
+      { name: "ORANGE", hex: "#FF6326" },
+      { name: "GOLD", hex: "#FFC857" },
+    ],
+    screens: [
+      { title: "HOME / DISCOVER", image: "assets/night-bite-home.png" },
+      { title: "STORE / MENU", image: "assets/night-bite-menu.png" },
+      { title: "ORDER / DELIVERY", image: "assets/night-bite-order.png" },
+    ],
+  },
+  {
     id: "ongyeol",
     title: "ONGYEOL (온결)",
     category: "WEB",
