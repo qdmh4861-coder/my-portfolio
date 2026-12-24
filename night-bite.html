@@ -27,56 +27,325 @@
     <section class="nb-section"><p class="nb-kicker">04 / RESPONSIVE SCREENS</p><h2>모든 화면에서 이어지는 경험</h2><p class="nb-copy">Desktop · Tablet · Mobile 반응형으로 구성했습니다.</p><div class="nb-screens" id="nb-screens"></div></section>
     <section class="nb-outro"><p class="nb-kicker">READY FOR A LATE NIGHT BITE?</p><a class="nb-website" id="nb-website-bottom" target="_blank" rel="noopener noreferrer">OPEN NIGHT BITE ↗</a></section>
   <!-- NB-SUBSCREENS-START -->
-<section id="nb-subpages" style="max-width:1440px;margin:100px auto;padding:0 24px;box-sizing:border-box;">
-<p style="color:#ff6326;letter-spacing:3px;font-size:13px;">SERVICE SCREENS</p>
-<h2 style="font-size:clamp(28px,4vw,48px);margin:16px 0 40px;color:#f5f1e8;">
-주요 서비스 화면
-</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px 28px;">
-<figure style="margin:0;">
-<img src="assets/night-bite-category.png" alt="음식 카테고리" loading="lazy"
-style="display:block;width:100%;height:auto;border-radius:8px;">
-<figcaption style="margin-top:18px;font-size:18px;color:#f5f1e8;">
-음식 카테고리
-</figcaption>
-</figure>
-<figure style="margin:0;">
-<img src="assets/night-bite-search.png" alt="음식 및 매장 검색" loading="lazy"
-style="display:block;width:100%;height:auto;border-radius:8px;">
-<figcaption style="margin-top:18px;font-size:18px;color:#f5f1e8;">
-음식 및 매장 검색
-</figcaption>
-</figure>
-<figure style="margin:0;">
-<img src="assets/night-bite-wishlist.png" alt="찜 목록" loading="lazy"
-style="display:block;width:100%;height:auto;border-radius:8px;">
-<figcaption style="margin-top:18px;font-size:18px;color:#f5f1e8;">
-찜 목록
-</figcaption>
-</figure>
-<figure style="margin:0;">
-<img src="assets/night-bite-cart.png" alt="장바구니" loading="lazy"
-style="display:block;width:100%;height:auto;border-radius:8px;">
-<figcaption style="margin-top:18px;font-size:18px;color:#f5f1e8;">
-장바구니
-</figcaption>
-</figure>
-<figure style="margin:0;">
-<img src="assets/night-bite-login.png" alt="로그인" loading="lazy"
-style="display:block;width:100%;height:auto;border-radius:8px;">
-<figcaption style="margin-top:18px;font-size:18px;color:#f5f1e8;">
-로그인
-</figcaption>
-</figure>
-<figure style="margin:0;">
-<img src="assets/night-bite-signup.png" alt="회원가입" loading="lazy"
-style="display:block;width:100%;height:auto;border-radius:8px;">
-<figcaption style="margin-top:18px;font-size:18px;color:#f5f1e8;">
-회원가입
-</figcaption>
-</figure>
-</div>
+
+<style>
+#nb-case {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+    color: #F5F1E8;
+}
+#nb-case * { box-sizing: border-box; }
+#nb-case .case-section {
+    padding: 100px 0;
+    border-top: 1px solid #333;
+}
+#nb-case .eyebrow {
+    color: #FF6326;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+#nb-case h2 {
+    font-size: clamp(30px, 4vw, 54px);
+    line-height: 1.2;
+    margin: 0 0 28px;
+}
+#nb-case h3 {
+    font-size: 22px;
+    margin: 0 0 15px;
+}
+#nb-case p {
+    color: #AAAAAA;
+    font-size: 16px;
+    line-height: 1.9;
+}
+#nb-case .case-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 32px;
+}
+#nb-case .case-card {
+    padding: 32px;
+    background: #202020;
+    border: 1px solid #333;
+}
+#nb-case .case-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #333;
+}
+#nb-case figure { margin: 0; }
+#nb-case figcaption { margin-top: 22px; }
+#nb-case .flow {
+    display: grid;
+    grid-template-columns: repeat(6,minmax(0,1fr));
+    gap: 12px;
+}
+#nb-case .flow-step {
+    padding: 24px 12px;
+    text-align: center;
+    border: 1px solid #FF6326;
+    background: #201A17;
+}
+#nb-case .flow-step span {
+    display: block;
+    color: #FF6326;
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+#nb-case .colors {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 16px;
+}
+#nb-case .swatch {
+    height: 120px;
+    border: 1px solid #444;
+}
+@media(max-width:834px) {
+    #nb-case { padding: 0 24px; }
+    #nb-case .case-section { padding: 65px 0; }
+    #nb-case .flow { grid-template-columns: repeat(3,1fr); }
+}
+@media(max-width:600px) {
+    #nb-case { padding: 0 18px; }
+    #nb-case .case-grid { grid-template-columns: 1fr; }
+    #nb-case .colors { grid-template-columns: repeat(2,1fr); }
+    #nb-case .case-card { padding: 24px; }
+}
+</style>
+
+<div id="nb-case">
+
+<section class="case-section">
+    <div class="eyebrow">PROJECT STRATEGY</div>
+    <h2>밤에 특화된 새로운 배달 경험</h2>
+    <p>
+        NIGHT BITE는 심야 시간대 음식 탐색과 주문 과정의
+        편의성을 높이기 위해 기획한 개인 반응형 웹 프로젝트입니다.
+        메뉴 탐색부터 주문, 결제, 배달 상태 확인까지
+        하나의 흐름으로 연결하는 것을 목표로 했습니다.
+    </p>
+
+    <div class="case-grid">
+        <div class="case-card">
+            <h3>Problem</h3>
+            <p>늦은 시간에 주문 가능한 매장을 찾기 어렵고,
+            메뉴 선택과 배달비 비교에 시간이 소요될 수 있습니다.</p>
+        </div>
+        <div class="case-card">
+            <h3>Solution</h3>
+            <p>심야 영업 매장, 1인 야식, 할인 혜택,
+            추천 룰렛을 통해 음식 선택을 돕는 서비스를 설계했습니다.</p>
+        </div>
+    </div>
 </section>
+
+<section class="case-section">
+    <div class="eyebrow">VISUAL IDENTITY</div>
+    <h2>깊은 밤을 표현하는 컬러 시스템</h2>
+    <p>
+        어두운 배경으로 심야 서비스의 정체성을 표현하고,
+        오렌지 컬러를 주문 버튼과 주요 혜택에 적용했습니다.
+    </p>
+
+    <div class="colors">
+        <div>
+            <div class="swatch" style="background:#121212"></div>
+            <p>Midnight Black<br>#121212</p>
+        </div>
+        <div>
+            <div class="swatch" style="background:#FF6326"></div>
+            <p>Signature Orange<br>#FF6326</p>
+        </div>
+        <div>
+            <div class="swatch" style="background:#FFC857"></div>
+            <p>Warm Gold<br>#FFC857</p>
+        </div>
+        <div>
+            <div class="swatch" style="background:#F5F1E8"></div>
+            <p>Soft Ivory<br>#F5F1E8</p>
+        </div>
+    </div>
+
+    <div class="case-grid">
+        <div class="case-card">
+            <h3 style="font-family:Pretendard,sans-serif">Pretendard</h3>
+            <p>한글 정보의 가독성과 일관성</p>
+        </div>
+        <div class="case-card">
+            <h3 style="font-family:'Space Grotesk',sans-serif">Space Grotesk</h3>
+            <p>영문 타이틀과 브랜드 아이덴티티</p>
+        </div>
+    </div>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">USER FLOW</div>
+    <h2>음식 탐색부터 배달 완료까지</h2>
+    <p>주요 주문 과정을 단계별로 연결했습니다.</p>
+
+    <div class="flow">
+        <div class="flow-step"><span>01</span>메뉴 탐색</div>
+        <div class="flow-step"><span>02</span>매장 선택</div>
+        <div class="flow-step"><span>03</span>옵션 선택</div>
+        <div class="flow-step"><span>04</span>장바구니</div>
+        <div class="flow-step"><span>05</span>모의 결제</div>
+        <div class="flow-step"><span>06</span>배달 현황</div>
+    </div>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">MAIN EXPERIENCE</div>
+    <h2>NIGHT BITE 메인 홈페이지</h2>
+    <p>
+        심야 맛집, 인기 메뉴, 1인 야식, 할인 이벤트를 중심으로
+        사용자가 원하는 음식에 접근할 수 있도록 구성했습니다.
+    </p>
+
+    <a href="assets/night-bite-desktop.png" target="_blank">
+        <img class="case-image"
+             src="assets/night-bite-desktop.png"
+             alt="NIGHT BITE 실제 메인 홈페이지"
+             loading="lazy">
+    </a>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">FOOD DISCOVERY</div>
+    <h2>원하는 음식을 찾는 과정</h2>
+
+    <div class="case-grid">
+        <figure>
+            <img class="case-image"
+                 src="assets/night-bite-category.png"
+                 alt="음식 카테고리" loading="lazy">
+            <figcaption>
+                <h3>카테고리 및 필터</h3>
+                <p>음식 종류와 매장 조건에 맞는 탐색 구조입니다.</p>
+            </figcaption>
+        </figure>
+        <figure>
+            <img class="case-image"
+                 src="assets/night-bite-search.png"
+                 alt="검색" loading="lazy">
+            <figcaption>
+                <h3>검색 서비스</h3>
+                <p>음식명과 매장명을 통해 메뉴를 탐색하는 화면입니다.</p>
+            </figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">ORDER EXPERIENCE</div>
+    <h2>편리한 주문을 위한 기능</h2>
+
+    <div class="case-grid">
+        <figure>
+            <img class="case-image"
+                 src="assets/night-bite-wishlist.png"
+                 alt="찜 목록" loading="lazy">
+            <figcaption>
+                <h3>찜 목록</h3>
+                <p>관심 있는 메뉴와 매장을 저장하고 관리합니다.</p>
+            </figcaption>
+        </figure>
+        <figure>
+            <img class="case-image"
+                 src="assets/night-bite-cart.png"
+                 alt="장바구니" loading="lazy">
+            <figcaption>
+                <h3>장바구니</h3>
+                <p>선택한 메뉴와 옵션, 주문금액을 확인하는 화면입니다.</p>
+            </figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">SPECIAL FEATURES</div>
+    <h2>심야 배달 플랫폼의 차별화</h2>
+
+    <div class="case-grid">
+        <div class="case-card">
+            <h3>야식 추천 룰렛</h3>
+            <p>메뉴 선택이 어려운 사용자에게 무작위 음식 추천을 제공합니다.</p>
+        </div>
+        <div class="case-card">
+            <h3>심야 한정 할인</h3>
+            <p>시간대별 이벤트와 할인 쿠폰을 중심으로 혜택을 구성했습니다.</p>
+        </div>
+        <div class="case-card">
+            <h3>1인 야식</h3>
+            <p>혼자 주문하는 사용자를 고려한 메뉴 탐색 구조입니다.</p>
+        </div>
+        <div class="case-card">
+            <h3>배달 현황 시뮬레이션</h3>
+            <p>주문 접수부터 배달 완료까지의 과정을 모의 구현했습니다.</p>
+        </div>
+    </div>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">MEMBER SERVICE</div>
+    <h2>일관된 회원 서비스 경험</h2>
+
+    <div class="case-grid">
+        <figure>
+            <img class="case-image"
+                 src="assets/night-bite-login.png"
+                 alt="로그인" loading="lazy">
+            <figcaption><h3>로그인</h3></figcaption>
+        </figure>
+        <figure>
+            <img class="case-image"
+                 src="assets/night-bite-signup.png"
+                 alt="회원가입" loading="lazy">
+            <figcaption><h3>회원가입</h3></figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="case-section">
+    <div class="eyebrow">DEVELOPMENT</div>
+    <h2>퍼블리싱 및 기능 구현</h2>
+
+    <div class="case-grid">
+        <div class="case-card">
+            <h3>HTML · CSS</h3>
+            <p>반응형 레이아웃과 일관된 UI 컴포넌트 구성</p>
+        </div>
+        <div class="case-card">
+            <h3>JavaScript</h3>
+            <p>검색, 필터, 메뉴 옵션 및 가격 계산 인터랙션</p>
+        </div>
+        <div class="case-card">
+            <h3>LocalStorage</h3>
+            <p>찜, 장바구니, 쿠폰 및 데모 주문 데이터 관리</p>
+        </div>
+        <div class="case-card">
+            <h3>GitHub Pages</h3>
+            <p>정적 웹 프로젝트 배포 및 버전 관리</p>
+        </div>
+    </div>
+    <p>실제 결제 및 배달 위치 추적은 포트폴리오용 시뮬레이션입니다.</p>
+</section>
+
+<section class="case-section" style="text-align:center;">
+    <h2>오늘 밤, NIGHT BITE</h2>
+    <a href="https://qdmh4861-coder.github.io/NIGHT-BITE/"
+       target="_blank" rel="noopener"
+       style="display:inline-block;background:#FF6326;color:#121212;padding:20px 40px;text-decoration:none;font-weight:700;">
+        VISIT WEBSITE
+    </a>
+</section>
+
+</div>
 <!-- NB-SUBSCREENS-END --></main>
   <footer class="nb-footer"><a class="nb-logo" href="index.html">SUGYEONG<span>.</span></a><a href="index.html#work">BACK TO WORK ↑</a></footer>
 </body>
