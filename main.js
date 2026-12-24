@@ -138,14 +138,9 @@ function createProjectCard(project) {
     image.alt = `${project.title} 프로젝트 대표 이미지`;
     if (project.id === "night-bite") {
       image.addEventListener("error", () => {
+        image.hidden = true;
         artwork.classList.remove("project-art--image");
-        artwork.setAttribute("aria-hidden", "true");
-        const shape = document.createElement("span");
-        shape.className = "project-art__shape";
-        const wordmark = document.createElement("span");
-        wordmark.className = "project-art__wordmark";
-        wordmark.textContent = project.englishTitle || project.title;
-        artwork.replaceChildren(shape, wordmark);
+        artwork.classList.add("project-art--missing");
       }, { once: true });
     }
     artwork.append(image);
